@@ -88,10 +88,11 @@ def chart_mql(df):
         rows.append((label, n))
     total = counts.sum()
     fig, ax = brand.chart(height=4.0, label_in=1.6)
-    brand.hbar(ax, [r[0] for r in rows], [r[1] for r in rows], {0}, lambda v: f"{v:,}", HIGHLIGHT)
+    brand.hbar(ax, [r[0] for r in rows], [r[1] for r in rows], {0}, lambda v: f"{v:,}", HIGHLIGHT, room=0.3)
     brand.titles(fig, "4 in 10 marketing leads were never assigned to anyone",
                  f"Follow-up status of {total} marketing-qualified leads (MQLs), against a 24-hour target")
     brand.credit(fig, "Synthetic HubSpot-style CRM export, 20 Nov 2026 snapshot")
+    brand.note_after(ax, f"{rows[0][1]:,}", f"{rows[0][1] / total:.0%} of all leads")
     brand.save(fig, IMG / "01_mql_follow_up.png")
 
 

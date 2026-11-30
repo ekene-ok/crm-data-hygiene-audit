@@ -11,11 +11,17 @@ A CRM is the system sales and marketing use to track contacts, companies and dea
 - **Almost half the open sales forecast was stale:** $2.48M of $5.42M had a passed close date or no activity in 30 days
 - **Duplicates and missing fields exist but are smaller problems** (under 9% each)
 
-![4 in 10 marketing leads were never assigned to anyone](images/01_mql_follow_up.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/01_mql_follow_up_dark.png">
+  <img alt="4 in 10 marketing leads were never assigned to anyone" src="images/01_mql_follow_up.png">
+</picture>
 
 **How to read it:** each bar counts marketing leads by what happened to them. The biggest group (158 of 371) was never assigned to anyone.
 
-![Most busy self-serve teams have nobody from sales talking to them](images/02_unrouted_product_qualified.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/02_unrouted_product_qualified_dark.png">
+  <img alt="Most busy self-serve teams have nobody from sales talking to them" src="images/02_unrouted_product_qualified.png">
+</picture>
 
 ## What I'd do
 
