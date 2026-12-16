@@ -1,0 +1,1789 @@
+contact_id,lifecycle_stage,lead_source,industry,job_role,problem
+P000000,customer,event,,Founder or owner,Industry blank
+P000001,customer,organic_search,,Communications,Industry blank
+P000003,customer,event,,Operations,Industry blank
+P000004,customer,organic_search,,Founder or owner,Industry blank
+P000005,customer,paid_social,,Content,Industry blank
+P000006,customer,product_signup,,Learning and development,Industry blank
+P000007,customer,product_signup,,,Industry blank
+P000008,customer,webinar,,Communications,Industry blank
+P000009,customer,product_signup,,Other,Industry blank
+P000016,customer,product_signup,,,Industry blank
+P000020,customer,paid_social,,,Industry blank
+P000035,marketingqualifiedlead,paid_social,,Founder or owner,Industry blank
+P000063,customer,paid_social,,Operations,Industry blank
+P000065,customer,referral,,Sales,Industry blank
+P000078,customer,organic_search,,Sales,Industry blank
+P000079,customer,product_signup,,Operations,Industry blank
+P000099,lead,(no source),,Founder or owner,Industry blank
+P000101,marketingqualifiedlead,webinar,,Marketing,Industry blank
+P000121,customer,product_signup,,Communications,Industry blank
+P000131,customer,organic_search,,Founder or owner,Industry blank
+P000161,customer,product_signup,,Communications,Industry blank
+P000194,customer,organic_search,,Marketing,Industry blank
+P000201,customer,paid_social,,,Industry blank
+P000243,customer,product_signup,,Operations,Industry blank
+P000245,customer,organic_search,,Content,Industry blank
+P000260,customer,product_signup,,Sales,Industry blank
+P000271,lead,(no source),,,Industry blank
+P000311,customer,product_signup,,Content,Industry blank
+P000321,customer,event,,Operations,Industry blank
+P000351,customer,(no source),,Sales,Industry blank
+P000375,marketingqualifiedlead,paid_social,,Communications,Industry blank
+P000401,customer,webinar,,Founder or owner,Industry blank
+P000429,subscriber,product_signup,,Marketing,Industry blank
+P000430,customer,paid_social,,Content,Industry blank
+P000431,customer,(no source),,Marketing,Industry blank
+P000453,customer,product_signup,,Learning and development,Industry blank
+P000483,lead,organic_search,,Sales,Industry blank
+P000492,lead,(no source),,Founder or owner,Industry blank
+P000493,subscriber,organic_search,,Content,Industry blank
+P000500,customer,product_signup,,Founder or owner,Industry blank
+P000531,customer,organic_search,,Operations,Industry blank
+P000593,customer,organic_search,,Marketing,Industry blank
+P000656,customer,event,,Operations,Industry blank
+P000690,customer,organic_search,,Founder or owner,Industry blank
+P000704,lead,product_signup,,Communications,Industry blank
+P000705,subscriber,paid_social,,Founder or owner,Industry blank
+P000711,customer,(no source),,Operations,Industry blank
+P000733,customer,product_signup,,Learning and development,Industry blank
+P000746,customer,product_signup,,Learning and development,Industry blank
+P000755,customer,product_signup,,Founder or owner,Industry blank
+P000763,subscriber,organic_search,,Sales,Industry blank
+P000764,subscriber,product_signup,,Founder or owner,Industry blank
+P000765,subscriber,product_signup,,Communications,Industry blank
+P000809,customer,paid_social,,Founder or owner,Industry blank
+P000816,marketingqualifiedlead,product_signup,,Learning and development,Industry blank
+P000817,marketingqualifiedlead,paid_social,,Learning and development,Industry blank
+P000824,customer,product_signup,,Founder or owner,Industry blank
+P000858,customer,organic_search,,Communications,Industry blank
+P000859,customer,referral,,Marketing,Industry blank
+P000860,customer,paid_social,,Marketing,Industry blank
+P000863,lead,product_signup,,Content,Industry blank
+P000868,customer,referral,,Content,Industry blank
+P000921,lead,paid_social,,Learning and development,Industry blank
+P000924,customer,event,,Content,Industry blank
+P000948,customer,product_signup,,,Industry blank
+P000949,customer,referral,,Learning and development,Industry blank
+P000961,customer,product_signup,,Sales,Industry blank
+P000979,customer,paid_social,,Founder or owner,Industry blank
+P000980,customer,product_signup,,Other,Industry blank
+P000986,customer,(no source),,Learning and development,Industry blank
+P000991,subscriber,product_signup,,,Industry blank
+P001022,customer,product_signup,,Learning and development,Industry blank
+P001049,customer,event,,Marketing,Industry blank
+P001062,lead,organic_search,,Founder or owner,Industry blank
+P001148,customer,(no source),,Founder or owner,Industry blank
+P001168,customer,product_signup,,Sales,Industry blank
+P001180,lead,paid_social,,Operations,Industry blank
+P001192,customer,(no source),,Marketing,Industry blank
+P001209,customer,product_signup,,Communications,Industry blank
+P001210,customer,product_signup,,Operations,Industry blank
+P001254,lead,organic_search,,Content,Industry blank
+P001255,lead,paid_social,,Operations,Industry blank
+P001256,marketingqualifiedlead,(no source),,Sales,Industry blank
+P001275,lead,product_signup,,Communications,Industry blank
+P001340,customer,product_signup,,Founder or owner,Industry blank
+P001371,marketingqualifiedlead,product_signup,,Communications,Industry blank
+P001387,customer,product_signup,,Communications,Industry blank
+P001393,customer,product_signup,,,Industry blank
+P001394,lead,(no source),,Founder or owner,Industry blank
+P001395,lead,product_signup,,Marketing,Industry blank
+P001426,subscriber,product_signup,,,Industry blank
+P001451,marketingqualifiedlead,organic_search,,Operations,Industry blank
+P001452,lead,webinar,,Learning and development,Industry blank
+P001453,marketingqualifiedlead,product_signup,,Operations,Industry blank
+P001455,customer,event,,Content,Industry blank
+P001469,marketingqualifiedlead,paid_social,,Founder or owner,Industry blank
+P001509,subscriber,paid_social,,Learning and development,Industry blank
+P001512,customer,paid_social,,Sales,Industry blank
+P001531,customer,paid_social,,Learning and development,Industry blank
+P001532,customer,organic_search,,Operations,Industry blank
+P001533,customer,paid_social,,Learning and development,Industry blank
+P001548,customer,webinar,,Communications,Industry blank
+P001551,customer,product_signup,,Communications,Industry blank
+P001579,subscriber,organic_search,,Communications,Industry blank
+P001580,subscriber,product_signup,,Founder or owner,Industry blank
+P001586,customer,webinar,,Content,Industry blank
+P001587,customer,product_signup,,Founder or owner,Industry blank
+P001589,customer,product_signup,,Operations,Industry blank
+P001591,customer,product_signup,,Content,Industry blank
+P001601,customer,organic_search,,Learning and development,Industry blank
+P001668,subscriber,organic_search,,Operations,Industry blank
+P001702,customer,referral,,Sales,Industry blank
+P001737,customer,webinar,,Founder or owner,Industry blank
+P001738,customer,webinar,,Sales,Industry blank
+P001762,customer,webinar,,Marketing,Industry blank
+P001793,lead,paid_social,,Learning and development,Industry blank
+P001796,customer,(no source),,Founder or owner,Industry blank
+P001797,customer,product_signup,,,Industry blank
+P001798,customer,product_signup,,Founder or owner,Industry blank
+P001799,customer,organic_search,,Marketing,Industry blank
+P001800,customer,product_signup,,Founder or owner,Industry blank
+P001801,customer,organic_search,,Learning and development,Industry blank
+P001802,customer,(no source),,Marketing,Industry blank
+P001803,customer,webinar,,Communications,Industry blank
+P001804,customer,paid_social,,Operations,Industry blank
+P001805,customer,organic_search,,Sales,Industry blank
+P001851,subscriber,(no source),,Founder or owner,Industry blank
+P001886,lead,organic_search,,Learning and development,Industry blank
+P001891,customer,webinar,,Sales,Industry blank
+P001956,customer,paid_social,,Learning and development,Industry blank
+P001966,customer,product_signup,,Communications,Industry blank
+P001967,customer,webinar,,Operations,Industry blank
+P001970,customer,organic_search,,Communications,Industry blank
+P002020,customer,paid_social,,Marketing,Industry blank
+P002078,customer,product_signup,,Marketing,Industry blank
+P002097,customer,event,,Founder or owner,Industry blank
+P002109,lead,product_signup,,,Industry blank
+P002117,customer,product_signup,,Operations,Industry blank
+P002118,customer,organic_search,,Communications,Industry blank
+P002123,customer,event,,,Industry blank
+P002169,subscriber,product_signup,,Operations,Industry blank
+P002175,customer,referral,,Communications,Industry blank
+P002178,customer,product_signup,,Learning and development,Industry blank
+P002193,customer,organic_search,,Sales,Industry blank
+P002230,customer,product_signup,,Operations,Industry blank
+P002233,customer,product_signup,,Marketing,Industry blank
+P002234,customer,organic_search,,Sales,Industry blank
+P002238,customer,organic_search,,Communications,Industry blank
+P002284,customer,(no source),,Learning and development,Industry blank
+P002288,customer,product_signup,,Operations,Industry blank
+P002289,customer,product_signup,,Learning and development,Industry blank
+P002323,customer,product_signup,,,Industry blank
+P002337,lead,organic_search,,Founder or owner,Industry blank
+P002340,lead,product_signup,,Marketing,Industry blank
+P002341,subscriber,paid_social,,Sales,Industry blank
+P002342,subscriber,webinar,,Operations,Industry blank
+P002354,customer,product_signup,,Founder or owner,Industry blank
+P002366,customer,referral,,Communications,Industry blank
+P002375,marketingqualifiedlead,product_signup,,,Industry blank
+P002406,customer,organic_search,,Communications,Industry blank
+P002438,customer,product_signup,,Learning and development,Industry blank
+P002452,customer,organic_search,,Communications,Industry blank
+P002453,lead,product_signup,,Sales,Industry blank
+P002479,customer,organic_search,,Learning and development,Industry blank
+P002482,customer,product_signup,,,Industry blank
+P002484,lead,referral,,Founder or owner,Industry blank
+P002487,customer,organic_search,,Operations,Industry blank
+P002524,customer,organic_search,,Communications,Industry blank
+P002544,customer,organic_search,,Marketing,Industry blank
+P002545,customer,product_signup,,Operations,Industry blank
+P002558,customer,(no source),,Content,Industry blank
+P002573,customer,paid_social,,Operations,Industry blank
+P002574,customer,product_signup,,Sales,Industry blank
+P002575,customer,(no source),,Learning and development,Industry blank
+P002576,customer,organic_search,,Communications,Industry blank
+P002582,customer,product_signup,,Learning and development,Industry blank
+P002583,customer,webinar,,Sales,Industry blank
+P002585,customer,product_signup,,Operations,Industry blank
+P002586,customer,organic_search,,Learning and development,Industry blank
+P002601,customer,paid_social,,Operations,Industry blank
+P002626,lead,paid_social,,Learning and development,Industry blank
+P002644,customer,product_signup,,Marketing,Industry blank
+P002654,customer,webinar,,Marketing,Industry blank
+P002664,customer,product_signup,,Sales,Industry blank
+P002686,subscriber,paid_social,,Operations,Industry blank
+P002703,customer,(no source),,Founder or owner,Industry blank
+P002719,customer,product_signup,,Founder or owner,Industry blank
+P002737,customer,webinar,,Content,Industry blank
+P002738,subscriber,product_signup,,Marketing,Industry blank
+P002739,marketingqualifiedlead,referral,,Communications,Industry blank
+P002743,customer,product_signup,,Operations,Industry blank
+P002757,customer,event,,Content,Industry blank
+P002801,customer,(no source),,Founder or owner,Industry blank
+P002807,customer,product_signup,,Learning and development,Industry blank
+P002829,lead,webinar,,Founder or owner,Industry blank
+P002831,customer,product_signup,,,Industry blank
+P002848,customer,product_signup,,Marketing,Industry blank
+P002849,customer,webinar,,Founder or owner,Industry blank
+P002850,customer,product_signup,,Operations,Industry blank
+P002851,subscriber,product_signup,,Founder or owner,Industry blank
+P002866,lead,referral,,Founder or owner,Industry blank
+P002888,marketingqualifiedlead,(no source),,Marketing,Industry blank
+P002889,customer,organic_search,,Communications,Industry blank
+P002890,customer,organic_search,,Marketing,Industry blank
+P002909,lead,webinar,,Sales,Industry blank
+P002939,customer,organic_search,,Operations,Industry blank
+P002948,marketingqualifiedlead,webinar,,Marketing,Industry blank
+P002960,customer,organic_search,,Learning and development,Industry blank
+P002967,lead,(no source),,Founder or owner,Industry blank
+P002990,subscriber,product_signup,,,Industry blank
+P003006,lead,organic_search,,Content,Industry blank
+P003018,customer,organic_search,,Operations,Industry blank
+P003064,marketingqualifiedlead,event,,Founder or owner,Industry blank
+P003065,subscriber,event,,Operations,Industry blank
+P003069,customer,(no source),,Operations,Industry blank
+P003085,customer,product_signup,,Learning and development,Industry blank
+P003199,customer,product_signup,,Marketing,Industry blank
+P003206,lead,product_signup,,,Industry blank
+P003213,customer,product_signup,,Marketing,Industry blank
+P003214,customer,paid_social,,Marketing,Industry blank
+P003215,customer,organic_search,,Communications,Industry blank
+P003248,customer,product_signup,,Operations,Industry blank
+P003267,customer,organic_search,,Communications,Industry blank
+P003308,customer,(no source),,Content,Industry blank
+P003346,marketingqualifiedlead,product_signup,,Communications,Industry blank
+P003352,customer,product_signup,,Other,Industry blank
+P003353,customer,paid_social,,Other,Industry blank
+P003355,customer,referral,,Marketing,Industry blank
+P003356,customer,paid_social,,Operations,Industry blank
+P003357,customer,product_signup,,Marketing,Industry blank
+P003370,subscriber,paid_social,,Learning and development,Industry blank
+P003378,customer,product_signup,,Content,Industry blank
+P003396,lead,product_signup,,Operations,Industry blank
+P003443,customer,organic_search,,Learning and development,Industry blank
+P003444,customer,webinar,,Marketing,Industry blank
+P003457,customer,product_signup,,Marketing,Industry blank
+P003529,customer,product_signup,,Content,Industry blank
+P003533,marketingqualifiedlead,(no source),,Communications,Industry blank
+P003537,lead,product_signup,,Founder or owner,Industry blank
+P003538,marketingqualifiedlead,paid_social,,Communications,Industry blank
+P003574,customer,product_signup,,Communications,Industry blank
+P003578,lead,product_signup,,,Industry blank
+P003579,lead,paid_social,,Learning and development,Industry blank
+P003580,subscriber,product_signup,,Operations,Industry blank
+P003586,lead,paid_social,,Learning and development,Industry blank
+P003609,customer,webinar,,Founder or owner,Industry blank
+P003611,customer,webinar,,Operations,Industry blank
+P003612,customer,organic_search,,Content,Industry blank
+P003614,customer,event,,Communications,Industry blank
+P003623,customer,product_signup,,Other,Industry blank
+P003636,customer,paid_social,,Learning and development,Industry blank
+P003638,customer,organic_search,,,Industry blank
+P003639,customer,event,,Communications,Industry blank
+P003640,customer,(no source),,Founder or owner,Industry blank
+P003641,customer,organic_search,,Marketing,Industry blank
+P003642,customer,webinar,,Communications,Industry blank
+P003643,customer,paid_social,,Communications,Industry blank
+P003645,lead,organic_search,,Founder or owner,Industry blank
+P003661,customer,organic_search,,Learning and development,Industry blank
+P003662,customer,organic_search,,Content,Industry blank
+P003706,subscriber,product_signup,,Marketing,Industry blank
+P003708,subscriber,product_signup,,,Industry blank
+P003733,customer,product_signup,,Content,Industry blank
+P003758,customer,organic_search,,Learning and development,Industry blank
+P003760,customer,paid_social,,Learning and development,Industry blank
+P003788,customer,product_signup,,Content,Industry blank
+P003793,customer,product_signup,,,Industry blank
+P003798,lead,(no source),,Communications,Industry blank
+P003842,customer,event,,Marketing,Industry blank
+P003843,customer,product_signup,,,Industry blank
+P003854,lead,webinar,,Operations,Industry blank
+P003862,customer,organic_search,,Communications,Industry blank
+P003884,marketingqualifiedlead,product_signup,,,Industry blank
+P003901,customer,product_signup,,Content,Industry blank
+P003902,customer,event,,Founder or owner,Industry blank
+P003906,customer,product_signup,,Learning and development,Industry blank
+P003907,customer,organic_search,,Content,Industry blank
+P003908,customer,paid_social,,Operations,Industry blank
+P003913,lead,paid_social,,Communications,Industry blank
+P003980,lead,product_signup,,Founder or owner,Industry blank
+P003999,customer,paid_social,,Communications,Industry blank
+P004033,customer,paid_social,,Operations,Industry blank
+P004035,customer,product_signup,,,Industry blank
+P004045,lead,organic_search,,Content,Industry blank
+P004046,subscriber,paid_social,,Sales,Industry blank
+P004075,marketingqualifiedlead,organic_search,,Communications,Industry blank
+P004079,marketingqualifiedlead,product_signup,,Learning and development,Industry blank
+P004082,customer,product_signup,,Content,Industry blank
+P004083,customer,product_signup,,Communications,Industry blank
+P004084,customer,(no source),,Learning and development,Industry blank
+P004091,marketingqualifiedlead,product_signup,,Marketing,Industry blank
+P004093,marketingqualifiedlead,organic_search,,Content,Industry blank
+P004097,lead,product_signup,,Communications,Industry blank
+P004112,customer,product_signup,,Content,Industry blank
+P004118,customer,organic_search,,Learning and development,Industry blank
+P004137,customer,webinar,,Founder or owner,Industry blank
+P004153,customer,organic_search,,Content,Industry blank
+P004177,customer,referral,,Marketing,Industry blank
+P004185,customer,product_signup,,Sales,Industry blank
+P004202,customer,product_signup,,Learning and development,Industry blank
+P004220,lead,product_signup,,Operations,Industry blank
+P004221,marketingqualifiedlead,webinar,,Learning and development,Industry blank
+P004222,marketingqualifiedlead,organic_search,,Learning and development,Industry blank
+P004247,customer,(no source),,Operations,Industry blank
+P004258,customer,(no source),,Content,Industry blank
+P004261,customer,product_signup,,Learning and development,Industry blank
+P004262,customer,paid_social,,Learning and development,Industry blank
+P004263,customer,paid_social,,Communications,Industry blank
+P004265,customer,organic_search,,Content,Industry blank
+P004266,customer,event,,Learning and development,Industry blank
+P004268,customer,organic_search,,Other,Industry blank
+P004269,customer,product_signup,,Content,Industry blank
+P004272,customer,product_signup,,,Industry blank
+P004303,customer,paid_social,,Learning and development,Industry blank
+P004390,lead,paid_social,,Learning and development,Industry blank
+P004412,customer,organic_search,,Sales,Industry blank
+P004417,customer,event,,Communications,Industry blank
+P004422,subscriber,product_signup,,Communications,Industry blank
+P004426,subscriber,organic_search,,Founder or owner,Industry blank
+P004427,marketingqualifiedlead,product_signup,,Content,Industry blank
+P004445,customer,product_signup,,Founder or owner,Industry blank
+P004453,lead,organic_search,,Communications,Industry blank
+P004464,subscriber,event,,Operations,Industry blank
+P004496,customer,organic_search,,Sales,Industry blank
+P004503,customer,product_signup,,,Industry blank
+P004504,customer,referral,,Sales,Industry blank
+P004506,customer,organic_search,,Communications,Industry blank
+P004507,customer,product_signup,,Operations,Industry blank
+P004509,customer,organic_search,,Communications,Industry blank
+P004511,customer,product_signup,,Marketing,Industry blank
+P004514,customer,organic_search,,Communications,Industry blank
+P004517,subscriber,product_signup,,Sales,Industry blank
+P004536,lead,paid_social,,Content,Industry blank
+P004540,customer,organic_search,,Operations,Industry blank
+P004553,customer,organic_search,,Founder or owner,Industry blank
+P004558,customer,referral,,Founder or owner,Industry blank
+P004577,customer,event,,Communications,Industry blank
+P004586,marketingqualifiedlead,product_signup,,Marketing,Industry blank
+P004593,customer,paid_social,,Communications,Industry blank
+P004595,customer,webinar,,Sales,Industry blank
+P004598,customer,organic_search,,Operations,Industry blank
+P004604,customer,paid_social,,Sales,Industry blank
+P004605,customer,paid_social,,Learning and development,Industry blank
+P004608,lead,organic_search,,Operations,Industry blank
+P004609,marketingqualifiedlead,paid_social,,Content,Industry blank
+P004610,subscriber,organic_search,,Sales,Industry blank
+P004611,lead,organic_search,,Communications,Industry blank
+P004659,customer,product_signup,,,Industry blank
+P004669,customer,event,,Marketing,Industry blank
+P004695,customer,referral,,Marketing,Industry blank
+P004697,customer,(no source),,Sales,Industry blank
+P004707,customer,product_signup,,,Industry blank
+P004717,customer,organic_search,,Communications,Industry blank
+P004736,customer,event,,Communications,Industry blank
+P004737,customer,(no source),,Operations,Industry blank
+P004749,customer,referral,,Communications,Industry blank
+P004773,lead,webinar,,Communications,Industry blank
+P004781,customer,paid_social,,Communications,Industry blank
+P004787,customer,paid_social,,Communications,Industry blank
+P004789,customer,organic_search,,Content,Industry blank
+P004795,subscriber,(no source),,Operations,Industry blank
+P004796,lead,paid_social,,Sales,Industry blank
+P004797,marketingqualifiedlead,event,,Content,Industry blank
+P004837,customer,organic_search,,Operations,Industry blank
+P004844,customer,product_signup,,Marketing,Industry blank
+P004889,customer,event,,Founder or owner,Industry blank
+P004919,customer,paid_social,,Content,Industry blank
+P004936,customer,paid_social,,Founder or owner,Industry blank
+P004954,customer,organic_search,,Learning and development,Industry blank
+P004969,lead,organic_search,,Communications,Industry blank
+P004991,customer,product_signup,,,Industry blank
+P005030,customer,paid_social,,Marketing,Industry blank
+P005045,customer,organic_search,,,Industry blank
+P005057,customer,(no source),,Content,Industry blank
+P005108,subscriber,(no source),,Founder or owner,Industry blank
+P005120,customer,webinar,,Communications,Industry blank
+P005127,subscriber,organic_search,,Communications,Industry blank
+P005143,customer,organic_search,,Learning and development,Industry blank
+P005152,customer,product_signup,,Founder or owner,Industry blank
+P005153,customer,paid_social,,Sales,Industry blank
+P005154,customer,(no source),,Learning and development,Industry blank
+P005155,customer,event,,Other,Industry blank
+P005162,customer,organic_search,,Operations,Industry blank
+P005169,customer,referral,,Sales,Industry blank
+P005174,customer,product_signup,,Operations,Industry blank
+P005176,customer,organic_search,,Content,Industry blank
+P005193,customer,organic_search,,Operations,Industry blank
+P005204,subscriber,organic_search,,Content,Industry blank
+P005233,customer,product_signup,,Marketing,Industry blank
+P005234,customer,referral,,Communications,Industry blank
+P005235,customer,organic_search,,Content,Industry blank
+P005243,customer,paid_social,,Content,Industry blank
+P005256,lead,referral,,Operations,Industry blank
+P005268,customer,(no source),,Operations,Industry blank
+P005269,customer,product_signup,,Marketing,Industry blank
+P005270,customer,organic_search,,Marketing,Industry blank
+P005272,marketingqualifiedlead,product_signup,,Learning and development,Industry blank
+P005273,subscriber,organic_search,,Content,Industry blank
+P005294,subscriber,organic_search,,Sales,Industry blank
+P005306,customer,organic_search,,Founder or owner,Industry blank
+P005334,marketingqualifiedlead,organic_search,,Content,Industry blank
+P005335,subscriber,(no source),,Content,Industry blank
+P005336,subscriber,product_signup,,Founder or owner,Industry blank
+P005350,lead,product_signup,,Sales,Industry blank
+P005354,subscriber,(no source),,Communications,Industry blank
+P005381,customer,event,,Learning and development,Industry blank
+P005389,marketingqualifiedlead,paid_social,,Content,Industry blank
+P005409,customer,organic_search,,Communications,Industry blank
+P005421,customer,product_signup,,,Industry blank
+P005448,lead,event,,Sales,Industry blank
+P005471,customer,organic_search,,Learning and development,Industry blank
+P005481,customer,webinar,,Founder or owner,Industry blank
+P005497,customer,product_signup,,Operations,Industry blank
+P005542,customer,product_signup,,Learning and development,Industry blank
+P005555,customer,(no source),,Learning and development,Industry blank
+P005556,marketingqualifiedlead,product_signup,,Communications,Industry blank
+P005557,subscriber,webinar,,Sales,Industry blank
+P005567,customer,product_signup,,Learning and development,Industry blank
+P005584,customer,referral,,Sales,Industry blank
+P005596,customer,event,,Operations,Industry blank
+P005597,customer,product_signup,,,Industry blank
+P005604,lead,paid_social,,,Industry blank
+P005619,customer,organic_search,,Marketing,Industry blank
+P005626,customer,product_signup,,Marketing,Industry blank
+P005669,customer,organic_search,,,Industry blank
+P005671,customer,product_signup,,,Industry blank
+P005673,customer,product_signup,,Content,Industry blank
+P005684,customer,product_signup,,Content,Industry blank
+P005696,customer,referral,,Sales,Industry blank
+P005703,customer,product_signup,,,Industry blank
+P005707,customer,organic_search,,Marketing,Industry blank
+P005708,customer,organic_search,,Operations,Industry blank
+P005709,customer,webinar,,Learning and development,Industry blank
+P005731,customer,webinar,,Marketing,Industry blank
+P005732,subscriber,(no source),,Marketing,Industry blank
+P005754,marketingqualifiedlead,organic_search,,Operations,Industry blank
+P005755,lead,paid_social,,Operations,Industry blank
+P005785,lead,product_signup,,,Industry blank
+P005787,customer,product_signup,,Sales,Industry blank
+P005788,lead,product_signup,,Communications,Industry blank
+P005806,customer,paid_social,,Learning and development,Industry blank
+P005819,subscriber,(no source),,Learning and development,Industry blank
+P005820,lead,product_signup,,Learning and development,Industry blank
+P005821,subscriber,product_signup,,,Industry blank
+P005843,customer,product_signup,,,Industry blank
+P005874,customer,organic_search,,Learning and development,Industry blank
+P005909,customer,product_signup,,Communications,Industry blank
+P005926,customer,product_signup,,Sales,Industry blank
+P005943,customer,product_signup,,,Industry blank
+P005944,customer,product_signup,,Marketing,Industry blank
+P005945,customer,product_signup,,Marketing,Industry blank
+P005955,subscriber,organic_search,,Founder or owner,Industry blank
+P005958,marketingqualifiedlead,product_signup,,,Industry blank
+P005959,lead,organic_search,,Founder or owner,Industry blank
+P005965,customer,organic_search,,Sales,Industry blank
+P005966,customer,organic_search,,Communications,Industry blank
+P005974,customer,webinar,,Sales,Industry blank
+P005976,customer,organic_search,,Communications,Industry blank
+P005977,customer,(no source),,Content,Industry blank
+P005978,customer,organic_search,,Founder or owner,Industry blank
+P005981,customer,referral,,Sales,Industry blank
+P005982,customer,product_signup,,Learning and development,Industry blank
+P005983,customer,(no source),,Founder or owner,Industry blank
+P005984,customer,organic_search,,Sales,Industry blank
+P005986,customer,product_signup,,Sales,Industry blank
+P005987,customer,referral,,Marketing,Industry blank
+P005988,customer,product_signup,,Other,Industry blank
+P005989,customer,product_signup,,Other,Industry blank
+P005990,customer,product_signup,,Marketing,Industry blank
+P005991,customer,paid_social,,Founder or owner,Industry blank
+P005992,customer,paid_social,,Communications,Industry blank
+P006000,customer,webinar,,Content,Industry blank
+P006001,customer,organic_search,,Sales,Industry blank
+P006020,marketingqualifiedlead,paid_social,,Founder or owner,Industry blank
+P006021,lead,organic_search,,Founder or owner,Industry blank
+P006023,subscriber,referral,,Learning and development,Industry blank
+P006036,customer,product_signup,,Founder or owner,Industry blank
+P006038,customer,product_signup,,Sales,Industry blank
+P006041,customer,(no source),,Operations,Industry blank
+P006042,lead,event,,Sales,Industry blank
+P006060,customer,paid_social,,Marketing,Industry blank
+P006061,customer,referral,,Operations,Industry blank
+P006064,customer,product_signup,,Learning and development,Industry blank
+P006065,customer,paid_social,,Founder or owner,Industry blank
+P006066,customer,paid_social,,Sales,Industry blank
+P006067,customer,organic_search,,Founder or owner,Industry blank
+P006081,subscriber,product_signup,,Marketing,Industry blank
+P006100,customer,organic_search,,Communications,Industry blank
+P006101,customer,event,,Learning and development,Industry blank
+P006102,customer,organic_search,,Content,Industry blank
+P006116,lead,product_signup,,,Industry blank
+P006148,subscriber,product_signup,,Marketing,Industry blank
+P006186,customer,referral,,Communications,Industry blank
+P006203,subscriber,organic_search,,Learning and development,Industry blank
+P006206,customer,paid_social,,Marketing,Industry blank
+P006212,customer,product_signup,,Founder or owner,Industry blank
+P006221,customer,referral,,Content,Industry blank
+P006265,customer,organic_search,,Founder or owner,Industry blank
+P006270,customer,product_signup,,Operations,Industry blank
+P006276,subscriber,(no source),,Content,Industry blank
+P006320,customer,product_signup,,Content,Industry blank
+P006321,customer,referral,,Operations,Industry blank
+P006328,customer,paid_social,,Marketing,Industry blank
+P006337,customer,product_signup,,,Industry blank
+P006344,lead,paid_social,,Communications,Industry blank
+P006362,customer,product_signup,,Content,Industry blank
+P006363,customer,referral,,Operations,Industry blank
+P006433,customer,(no source),,Sales,Industry blank
+P006436,customer,product_signup,,Operations,Industry blank
+P006446,lead,paid_social,,Operations,Industry blank
+P006495,customer,referral,,Other,Industry blank
+P006510,customer,product_signup,,Learning and development,Industry blank
+P006514,customer,product_signup,,Founder or owner,Industry blank
+P006561,customer,organic_search,,,Industry blank
+P006565,customer,referral,,Communications,Industry blank
+P006577,lead,product_signup,,Operations,Industry blank
+P006582,customer,product_signup,,Marketing,Industry blank
+P006595,customer,product_signup,,Sales,Industry blank
+P006596,customer,product_signup,,,Industry blank
+P006630,customer,product_signup,,Learning and development,Industry blank
+P006643,lead,product_signup,,Marketing,Industry blank
+P006713,customer,product_signup,,,Industry blank
+P006765,customer,product_signup,,Operations,Industry blank
+P006767,subscriber,product_signup,,Other,Industry blank
+P006795,subscriber,product_signup,,,Industry blank
+P000011,customer,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P000012,customer,organic_search,Other,Learning and development,"Industry shows ""Other"""
+P000013,customer,product_signup,Other,Communications,"Industry shows ""Other"""
+P000014,customer,organic_search,Other,Learning and development,"Industry shows ""Other"""
+P000025,lead,product_signup,Other,,"Industry shows ""Other"""
+P000100,lead,product_signup,Other,,"Industry shows ""Other"""
+P000138,marketingqualifiedlead,paid_social,Other,Communications,"Industry shows ""Other"""
+P000139,marketingqualifiedlead,organic_search,Other,Communications,"Industry shows ""Other"""
+P000165,subscriber,product_signup,Other,,"Industry shows ""Other"""
+P000166,lead,organic_search,Other,Marketing,"Industry shows ""Other"""
+P000167,subscriber,product_signup,Other,Other,"Industry shows ""Other"""
+P000185,subscriber,product_signup,Other,Other,"Industry shows ""Other"""
+P000186,subscriber,organic_search,Other,Sales,"Industry shows ""Other"""
+P000187,marketingqualifiedlead,(no source),Other,Communications,"Industry shows ""Other"""
+P000207,lead,organic_search,Other,Sales,"Industry shows ""Other"""
+P000208,lead,product_signup,Other,Learning and development,"Industry shows ""Other"""
+P000236,subscriber,product_signup,Other,Learning and development,"Industry shows ""Other"""
+P000256,customer,product_signup,Other,Learning and development,"Industry shows ""Other"""
+P000257,customer,paid_social,Other,Operations,"Industry shows ""Other"""
+P000264,lead,paid_social,Other,Communications,"Industry shows ""Other"""
+P000265,marketingqualifiedlead,organic_search,Other,Other,"Industry shows ""Other"""
+P000266,lead,product_signup,Other,,"Industry shows ""Other"""
+P000274,customer,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P000275,customer,product_signup,Other,,"Industry shows ""Other"""
+P000276,customer,product_signup,Other,Communications,"Industry shows ""Other"""
+P000277,customer,product_signup,Other,Learning and development,"Industry shows ""Other"""
+P000278,customer,product_signup,Other,Content,"Industry shows ""Other"""
+P000279,customer,organic_search,Other,Operations,"Industry shows ""Other"""
+P000280,customer,(no source),Other,Marketing,"Industry shows ""Other"""
+P000281,customer,product_signup,Other,Marketing,"Industry shows ""Other"""
+P000282,customer,product_signup,Other,Marketing,"Industry shows ""Other"""
+P000283,customer,paid_social,Other,Operations,"Industry shows ""Other"""
+P000284,customer,paid_social,Other,,"Industry shows ""Other"""
+P000285,customer,webinar,Other,Operations,"Industry shows ""Other"""
+P000286,customer,product_signup,Other,Content,"Industry shows ""Other"""
+P000287,customer,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P000289,customer,product_signup,Other,Operations,"Industry shows ""Other"""
+P000290,customer,webinar,Other,Operations,"Industry shows ""Other"""
+P000357,lead,product_signup,Other,Marketing,"Industry shows ""Other"""
+P000358,marketingqualifiedlead,product_signup,Other,Marketing,"Industry shows ""Other"""
+P000360,customer,product_signup,Other,Learning and development,"Industry shows ""Other"""
+P000363,customer,organic_search,Other,Content,"Industry shows ""Other"""
+P000364,customer,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P000374,subscriber,product_signup,Other,Sales,"Industry shows ""Other"""
+P000376,subscriber,product_signup,Other,Other,"Industry shows ""Other"""
+P000419,customer,product_signup,Other,,"Industry shows ""Other"""
+P000452,customer,product_signup,Other,Other,"Industry shows ""Other"""
+P000461,customer,organic_search,Other,Communications,"Industry shows ""Other"""
+P000462,customer,paid_social,Other,Content,"Industry shows ""Other"""
+P000463,customer,webinar,Other,Learning and development,"Industry shows ""Other"""
+P000464,customer,webinar,Other,Content,"Industry shows ""Other"""
+P000489,customer,paid_social,Other,Sales,"Industry shows ""Other"""
+P000491,customer,product_signup,Other,Other,"Industry shows ""Other"""
+P000543,lead,(no source),Other,Learning and development,"Industry shows ""Other"""
+P000544,marketingqualifiedlead,product_signup,Other,Communications,"Industry shows ""Other"""
+P000552,customer,webinar,Other,Content,"Industry shows ""Other"""
+P000553,customer,(no source),Other,Operations,"Industry shows ""Other"""
+P000555,subscriber,product_signup,Other,,"Industry shows ""Other"""
+P000556,customer,paid_social,Other,Marketing,"Industry shows ""Other"""
+P000624,customer,organic_search,Other,Communications,"Industry shows ""Other"""
+P000625,customer,product_signup,Other,Operations,"Industry shows ""Other"""
+P000626,customer,paid_social,Other,Marketing,"Industry shows ""Other"""
+P000627,customer,product_signup,Other,,"Industry shows ""Other"""
+P000637,lead,product_signup,Other,,"Industry shows ""Other"""
+P000644,subscriber,product_signup,Other,Sales,"Industry shows ""Other"""
+P000651,customer,paid_social,Other,Marketing,"Industry shows ""Other"""
+P000652,customer,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P000653,customer,paid_social,Other,Operations,"Industry shows ""Other"""
+P000654,customer,organic_search,Other,Founder or owner,"Industry shows ""Other"""
+P000655,customer,organic_search,Other,Other,"Industry shows ""Other"""
+P000657,customer,product_signup,Other,Marketing,"Industry shows ""Other"""
+P000692,customer,paid_social,Other,Content,"Industry shows ""Other"""
+P000693,customer,paid_social,Other,,"Industry shows ""Other"""
+P000694,customer,paid_social,Other,Operations,"Industry shows ""Other"""
+P000695,subscriber,referral,Other,Content,"Industry shows ""Other"""
+P000696,subscriber,organic_search,Other,Content,"Industry shows ""Other"""
+P000697,marketingqualifiedlead,event,Other,Communications,"Industry shows ""Other"""
+P000725,customer,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P000726,customer,webinar,Other,Marketing,"Industry shows ""Other"""
+P000727,customer,(no source),Other,Sales,"Industry shows ""Other"""
+P000728,customer,(no source),Other,Sales,"Industry shows ""Other"""
+P000729,customer,paid_social,Other,Founder or owner,"Industry shows ""Other"""
+P000730,customer,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P000731,customer,product_signup,Other,Communications,"Industry shows ""Other"""
+P000732,customer,(no source),Other,Marketing,"Industry shows ""Other"""
+P000734,customer,webinar,Other,Founder or owner,"Industry shows ""Other"""
+P000735,lead,product_signup,Other,Content,"Industry shows ""Other"""
+P000794,customer,product_signup,Other,Marketing,"Industry shows ""Other"""
+P000815,customer,(no source),Other,Learning and development,"Industry shows ""Other"""
+P000818,subscriber,organic_search,Other,Content,"Industry shows ""Other"""
+P000819,lead,organic_search,Other,Content,"Industry shows ""Other"""
+P000834,marketingqualifiedlead,product_signup,Other,,"Industry shows ""Other"""
+P000835,lead,referral,Other,Content,"Industry shows ""Other"""
+P000871,subscriber,product_signup,Other,Operations,"Industry shows ""Other"""
+P000872,lead,paid_social,Other,Operations,"Industry shows ""Other"""
+P000917,customer,product_signup,Other,Sales,"Industry shows ""Other"""
+P000922,subscriber,product_signup,Other,Operations,"Industry shows ""Other"""
+P000941,customer,webinar,Other,Sales,"Industry shows ""Other"""
+P000942,customer,webinar,Other,Other,"Industry shows ""Other"""
+P000962,customer,paid_social,Other,Operations,"Industry shows ""Other"""
+P000963,customer,paid_social,Other,Founder or owner,"Industry shows ""Other"""
+P001000,marketingqualifiedlead,organic_search,Other,Marketing,"Industry shows ""Other"""
+P001001,lead,product_signup,Other,Sales,"Industry shows ""Other"""
+P001002,lead,product_signup,Other,Learning and development,"Industry shows ""Other"""
+P001047,subscriber,product_signup,Other,Sales,"Industry shows ""Other"""
+P001066,customer,webinar,Other,Content,"Industry shows ""Other"""
+P001067,customer,organic_search,Other,,"Industry shows ""Other"""
+P001068,customer,product_signup,Other,Sales,"Industry shows ""Other"""
+P001073,customer,product_signup,Other,Learning and development,"Industry shows ""Other"""
+P001074,customer,webinar,Other,Founder or owner,"Industry shows ""Other"""
+P001075,customer,product_signup,Other,,"Industry shows ""Other"""
+P001076,customer,organic_search,Other,Learning and development,"Industry shows ""Other"""
+P001078,customer,event,Other,Operations,"Industry shows ""Other"""
+P001079,customer,organic_search,Other,Operations,"Industry shows ""Other"""
+P001080,customer,webinar,Other,Marketing,"Industry shows ""Other"""
+P001081,customer,product_signup,Other,Other,"Industry shows ""Other"""
+P001082,customer,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P001083,customer,organic_search,Other,Operations,"Industry shows ""Other"""
+P001084,customer,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P001086,customer,organic_search,Other,Founder or owner,"Industry shows ""Other"""
+P001087,customer,paid_social,Other,Sales,"Industry shows ""Other"""
+P001088,customer,referral,Other,Sales,"Industry shows ""Other"""
+P001208,customer,product_signup,Other,Marketing,"Industry shows ""Other"""
+P001249,lead,product_signup,Other,Marketing,"Industry shows ""Other"""
+P001250,marketingqualifiedlead,product_signup,Other,Marketing,"Industry shows ""Other"""
+P001251,marketingqualifiedlead,product_signup,Other,Sales,"Industry shows ""Other"""
+P001252,customer,product_signup,Other,Sales,"Industry shows ""Other"""
+P001253,customer,event,Other,Communications,"Industry shows ""Other"""
+P001276,lead,paid_social,Other,Learning and development,"Industry shows ""Other"""
+P001284,subscriber,product_signup,Other,Other,"Industry shows ""Other"""
+P001285,subscriber,product_signup,Other,Other,"Industry shows ""Other"""
+P001358,customer,product_signup,Other,Sales,"Industry shows ""Other"""
+P001364,customer,product_signup,Other,,"Industry shows ""Other"""
+P001365,customer,referral,Other,Communications,"Industry shows ""Other"""
+P001366,customer,product_signup,Other,Marketing,"Industry shows ""Other"""
+P001370,lead,referral,Other,Content,"Industry shows ""Other"""
+P001384,subscriber,product_signup,Other,,"Industry shows ""Other"""
+P001385,lead,product_signup,Other,Marketing,"Industry shows ""Other"""
+P001386,lead,product_signup,Other,Sales,"Industry shows ""Other"""
+P001407,customer,product_signup,Other,,"Industry shows ""Other"""
+P001408,customer,product_signup,Other,,"Industry shows ""Other"""
+P001409,customer,webinar,Other,Operations,"Industry shows ""Other"""
+P001411,customer,organic_search,Other,Communications,"Industry shows ""Other"""
+P001412,customer,product_signup,Other,Communications,"Industry shows ""Other"""
+P001413,customer,organic_search,Other,Marketing,"Industry shows ""Other"""
+P001414,customer,organic_search,Other,Content,"Industry shows ""Other"""
+P001415,customer,webinar,Other,Sales,"Industry shows ""Other"""
+P001416,customer,organic_search,Other,Learning and development,"Industry shows ""Other"""
+P001418,customer,event,Other,Communications,"Industry shows ""Other"""
+P001427,marketingqualifiedlead,product_signup,Other,Sales,"Industry shows ""Other"""
+P001439,marketingqualifiedlead,product_signup,Other,Communications,"Industry shows ""Other"""
+P001440,subscriber,paid_social,Other,Content,"Industry shows ""Other"""
+P001466,customer,product_signup,Other,Sales,"Industry shows ""Other"""
+P001468,customer,webinar,Other,Content,"Industry shows ""Other"""
+P001514,customer,product_signup,Other,Operations,"Industry shows ""Other"""
+P001549,customer,organic_search,Other,Content,"Industry shows ""Other"""
+P001564,customer,product_signup,Other,Learning and development,"Industry shows ""Other"""
+P001565,customer,organic_search,Other,Operations,"Industry shows ""Other"""
+P001644,lead,product_signup,Other,,"Industry shows ""Other"""
+P001645,marketingqualifiedlead,organic_search,Other,Learning and development,"Industry shows ""Other"""
+P001646,lead,organic_search,Other,Operations,"Industry shows ""Other"""
+P001674,lead,paid_social,Other,Content,"Industry shows ""Other"""
+P001675,subscriber,product_signup,Other,Operations,"Industry shows ""Other"""
+P001689,customer,product_signup,Other,Operations,"Industry shows ""Other"""
+P001690,customer,paid_social,Other,Communications,"Industry shows ""Other"""
+P001691,customer,product_signup,Other,Operations,"Industry shows ""Other"""
+P001692,customer,event,Other,Marketing,"Industry shows ""Other"""
+P001693,customer,organic_search,Other,Communications,"Industry shows ""Other"""
+P001694,customer,product_signup,Other,Other,"Industry shows ""Other"""
+P001695,customer,webinar,Other,Founder or owner,"Industry shows ""Other"""
+P001696,customer,paid_social,Other,Operations,"Industry shows ""Other"""
+P001720,customer,product_signup,Other,Content,"Industry shows ""Other"""
+P001726,customer,product_signup,Other,,"Industry shows ""Other"""
+P001727,customer,product_signup,Other,Communications,"Industry shows ""Other"""
+P001733,subscriber,product_signup,Other,Learning and development,"Industry shows ""Other"""
+P001754,customer,organic_search,Other,Content,"Industry shows ""Other"""
+P001755,customer,paid_social,Other,Communications,"Industry shows ""Other"""
+P001756,customer,product_signup,Other,Communications,"Industry shows ""Other"""
+P001794,lead,product_signup,Other,,"Industry shows ""Other"""
+P001811,customer,product_signup,Other,,"Industry shows ""Other"""
+P001812,customer,organic_search,Other,,"Industry shows ""Other"""
+P001814,customer,product_signup,Other,Learning and development,"Industry shows ""Other"""
+P001845,subscriber,product_signup,Other,Content,"Industry shows ""Other"""
+P001850,customer,product_signup,Other,Content,"Industry shows ""Other"""
+P001852,marketingqualifiedlead,product_signup,Other,Content,"Industry shows ""Other"""
+P001858,lead,product_signup,Other,Other,"Industry shows ""Other"""
+P001859,subscriber,product_signup,Other,Communications,"Industry shows ""Other"""
+P001888,marketingqualifiedlead,product_signup,Other,Content,"Industry shows ""Other"""
+P001938,subscriber,product_signup,Other,Communications,"Industry shows ""Other"""
+P001939,customer,organic_search,Other,Operations,"Industry shows ""Other"""
+P001940,lead,product_signup,Other,Sales,"Industry shows ""Other"""
+P001996,customer,product_signup,Other,Communications,"Industry shows ""Other"""
+P002040,customer,organic_search,Other,Operations,"Industry shows ""Other"""
+P002041,customer,product_signup,Other,Content,"Industry shows ""Other"""
+P002042,customer,(no source),Other,Communications,"Industry shows ""Other"""
+P002085,customer,product_signup,Other,Marketing,"Industry shows ""Other"""
+P002086,customer,webinar,Other,Content,"Industry shows ""Other"""
+P002087,customer,webinar,Other,Founder or owner,"Industry shows ""Other"""
+P002108,marketingqualifiedlead,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P002115,lead,product_signup,Other,Marketing,"Industry shows ""Other"""
+P002132,customer,product_signup,Other,Marketing,"Industry shows ""Other"""
+P002133,customer,product_signup,Other,,"Industry shows ""Other"""
+P002134,customer,webinar,Other,Founder or owner,"Industry shows ""Other"""
+P002135,subscriber,product_signup,Other,,"Industry shows ""Other"""
+P002136,subscriber,(no source),Other,Marketing,"Industry shows ""Other"""
+P002172,lead,referral,Other,Content,"Industry shows ""Other"""
+P002173,marketingqualifiedlead,product_signup,Other,Content,"Industry shows ""Other"""
+P002174,subscriber,product_signup,Other,,"Industry shows ""Other"""
+P002179,customer,product_signup,Other,,"Industry shows ""Other"""
+P002180,customer,product_signup,Other,Sales,"Industry shows ""Other"""
+P002204,customer,product_signup,Other,Communications,"Industry shows ""Other"""
+P002211,subscriber,product_signup,Other,Sales,"Industry shows ""Other"""
+P002212,lead,paid_social,Other,Sales,"Industry shows ""Other"""
+P002215,customer,organic_search,Other,Communications,"Industry shows ""Other"""
+P002216,customer,product_signup,Other,Other,"Industry shows ""Other"""
+P002235,customer,product_signup,Other,Other,"Industry shows ""Other"""
+P002236,customer,webinar,Other,Learning and development,"Industry shows ""Other"""
+P002237,customer,product_signup,Other,Communications,"Industry shows ""Other"""
+P002253,customer,product_signup,Other,Operations,"Industry shows ""Other"""
+P002257,marketingqualifiedlead,product_signup,Other,Sales,"Industry shows ""Other"""
+P002258,marketingqualifiedlead,organic_search,Other,Communications,"Industry shows ""Other"""
+P002275,customer,referral,Other,Learning and development,"Industry shows ""Other"""
+P002276,customer,organic_search,Other,Sales,"Industry shows ""Other"""
+P002277,customer,paid_social,Other,Content,"Industry shows ""Other"""
+P002278,customer,webinar,Other,Marketing,"Industry shows ""Other"""
+P002279,customer,product_signup,Other,Operations,"Industry shows ""Other"""
+P002280,customer,(no source),Other,Operations,"Industry shows ""Other"""
+P002281,customer,product_signup,Other,Sales,"Industry shows ""Other"""
+P002282,customer,paid_social,Other,Communications,"Industry shows ""Other"""
+P002283,customer,organic_search,Other,Marketing,"Industry shows ""Other"""
+P002285,customer,product_signup,Other,Marketing,"Industry shows ""Other"""
+P002380,customer,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P002407,customer,product_signup,Other,Operations,"Industry shows ""Other"""
+P002409,marketingqualifiedlead,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P002421,customer,webinar,Other,Sales,"Industry shows ""Other"""
+P002422,customer,product_signup,Other,Other,"Industry shows ""Other"""
+P002425,customer,paid_social,Other,Founder or owner,"Industry shows ""Other"""
+P002426,customer,webinar,Other,Founder or owner,"Industry shows ""Other"""
+P002427,customer,(no source),Other,Content,"Industry shows ""Other"""
+P002503,lead,product_signup,Other,Content,"Industry shows ""Other"""
+P002504,subscriber,webinar,Other,Sales,"Industry shows ""Other"""
+P002507,customer,product_signup,Other,,"Industry shows ""Other"""
+P002508,customer,paid_social,Other,Operations,"Industry shows ""Other"""
+P002509,customer,organic_search,Other,Founder or owner,"Industry shows ""Other"""
+P002510,customer,product_signup,Other,Communications,"Industry shows ""Other"""
+P002520,customer,product_signup,Other,Communications,"Industry shows ""Other"""
+P002521,customer,referral,Other,Content,"Industry shows ""Other"""
+P002522,customer,webinar,Other,Operations,"Industry shows ""Other"""
+P002523,customer,organic_search,Other,Communications,"Industry shows ""Other"""
+P002607,customer,product_signup,Other,Content,"Industry shows ""Other"""
+P002627,subscriber,(no source),Other,Founder or owner,"Industry shows ""Other"""
+P002642,customer,event,Other,Founder or owner,"Industry shows ""Other"""
+P002643,customer,product_signup,Other,Marketing,"Industry shows ""Other"""
+P002670,subscriber,paid_social,Other,Sales,"Industry shows ""Other"""
+P002671,lead,paid_social,Other,Sales,"Industry shows ""Other"""
+P002672,subscriber,product_signup,Other,Marketing,"Industry shows ""Other"""
+P002689,marketingqualifiedlead,product_signup,Other,,"Industry shows ""Other"""
+P002690,lead,product_signup,Other,Operations,"Industry shows ""Other"""
+P002699,customer,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P002718,customer,product_signup,Other,Other,"Industry shows ""Other"""
+P002825,customer,product_signup,Other,Operations,"Industry shows ""Other"""
+P002827,subscriber,product_signup,Other,Communications,"Industry shows ""Other"""
+P002828,lead,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P002835,marketingqualifiedlead,product_signup,Other,Marketing,"Industry shows ""Other"""
+P002836,lead,organic_search,Other,Founder or owner,"Industry shows ""Other"""
+P002867,customer,product_signup,Other,,"Industry shows ""Other"""
+P002898,marketingqualifiedlead,event,Other,Founder or owner,"Industry shows ""Other"""
+P002926,customer,paid_social,Other,Communications,"Industry shows ""Other"""
+P002927,customer,product_signup,Other,Other,"Industry shows ""Other"""
+P002997,customer,product_signup,Other,Operations,"Industry shows ""Other"""
+P002999,customer,webinar,Other,Other,"Industry shows ""Other"""
+P003000,customer,product_signup,Other,Sales,"Industry shows ""Other"""
+P003001,customer,paid_social,Other,Content,"Industry shows ""Other"""
+P003002,customer,product_signup,Other,Sales,"Industry shows ""Other"""
+P003003,customer,(no source),Other,Communications,"Industry shows ""Other"""
+P003004,customer,product_signup,Other,,"Industry shows ""Other"""
+P003005,customer,referral,Other,,"Industry shows ""Other"""
+P003023,marketingqualifiedlead,organic_search,Other,Content,"Industry shows ""Other"""
+P003051,customer,product_signup,Other,,"Industry shows ""Other"""
+P003088,customer,product_signup,Other,,"Industry shows ""Other"""
+P003092,lead,paid_social,Other,Operations,"Industry shows ""Other"""
+P003093,subscriber,product_signup,Other,,"Industry shows ""Other"""
+P003126,lead,organic_search,Other,Sales,"Industry shows ""Other"""
+P003127,lead,product_signup,Other,Communications,"Industry shows ""Other"""
+P003128,subscriber,paid_social,Other,Content,"Industry shows ""Other"""
+P003171,lead,referral,Other,Learning and development,"Industry shows ""Other"""
+P003204,lead,product_signup,Other,Sales,"Industry shows ""Other"""
+P003205,marketingqualifiedlead,webinar,Other,Communications,"Industry shows ""Other"""
+P003221,customer,product_signup,Other,Communications,"Industry shows ""Other"""
+P003222,customer,product_signup,Other,Content,"Industry shows ""Other"""
+P003246,customer,(no source),Other,Founder or owner,"Industry shows ""Other"""
+P003247,customer,product_signup,Other,Communications,"Industry shows ""Other"""
+P003252,customer,product_signup,Other,Operations,"Industry shows ""Other"""
+P003253,customer,product_signup,Other,Communications,"Industry shows ""Other"""
+P003283,subscriber,product_signup,Other,,"Industry shows ""Other"""
+P003284,lead,(no source),Other,Sales,"Industry shows ""Other"""
+P003359,lead,organic_search,Other,Learning and development,"Industry shows ""Other"""
+P003360,lead,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P003373,lead,webinar,Other,Sales,"Industry shows ""Other"""
+P003375,lead,product_signup,Other,Other,"Industry shows ""Other"""
+P003376,customer,product_signup,Other,Marketing,"Industry shows ""Other"""
+P003377,customer,product_signup,Other,,"Industry shows ""Other"""
+P003389,customer,product_signup,Other,,"Industry shows ""Other"""
+P003390,customer,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P003394,customer,(no source),Other,Operations,"Industry shows ""Other"""
+P003395,customer,organic_search,Other,Marketing,"Industry shows ""Other"""
+P003397,marketingqualifiedlead,product_signup,Other,,"Industry shows ""Other"""
+P003400,customer,organic_search,Other,Operations,"Industry shows ""Other"""
+P003401,customer,product_signup,Other,Content,"Industry shows ""Other"""
+P003418,lead,(no source),Other,Sales,"Industry shows ""Other"""
+P003419,subscriber,product_signup,Other,Sales,"Industry shows ""Other"""
+P003442,customer,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P003460,customer,product_signup,Other,Learning and development,"Industry shows ""Other"""
+P003461,customer,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P003462,customer,product_signup,Other,Communications,"Industry shows ""Other"""
+P003463,customer,paid_social,Other,Other,"Industry shows ""Other"""
+P003464,customer,(no source),Other,Content,"Industry shows ""Other"""
+P003465,customer,product_signup,Other,Sales,"Industry shows ""Other"""
+P003468,customer,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P003469,customer,product_signup,Other,Marketing,"Industry shows ""Other"""
+P003527,customer,product_signup,Other,Marketing,"Industry shows ""Other"""
+P003540,customer,product_signup,Other,,"Industry shows ""Other"""
+P003559,subscriber,product_signup,Other,Marketing,"Industry shows ""Other"""
+P003560,subscriber,product_signup,Other,,"Industry shows ""Other"""
+P003565,lead,product_signup,Other,Operations,"Industry shows ""Other"""
+P003566,lead,paid_social,Other,Founder or owner,"Industry shows ""Other"""
+P003567,marketingqualifiedlead,product_signup,Other,Operations,"Industry shows ""Other"""
+P003656,customer,product_signup,Other,Communications,"Industry shows ""Other"""
+P003657,customer,organic_search,Other,Operations,"Industry shows ""Other"""
+P003692,customer,organic_search,Other,Sales,"Industry shows ""Other"""
+P003703,lead,product_signup,Other,Marketing,"Industry shows ""Other"""
+P003727,subscriber,product_signup,Other,Content,"Industry shows ""Other"""
+P003728,subscriber,product_signup,Other,Learning and development,"Industry shows ""Other"""
+P003754,customer,paid_social,Other,Founder or owner,"Industry shows ""Other"""
+P003756,customer,event,Other,Founder or owner,"Industry shows ""Other"""
+P003766,customer,product_signup,Other,Marketing,"Industry shows ""Other"""
+P003767,customer,product_signup,Other,Operations,"Industry shows ""Other"""
+P003768,customer,product_signup,Other,Content,"Industry shows ""Other"""
+P003776,marketingqualifiedlead,product_signup,Other,Operations,"Industry shows ""Other"""
+P003777,lead,product_signup,Other,Operations,"Industry shows ""Other"""
+P003789,customer,referral,Other,Founder or owner,"Industry shows ""Other"""
+P003791,customer,product_signup,Other,Marketing,"Industry shows ""Other"""
+P003847,customer,product_signup,Other,Content,"Industry shows ""Other"""
+P003848,customer,webinar,Other,Content,"Industry shows ""Other"""
+P003857,lead,product_signup,Other,,"Industry shows ""Other"""
+P003860,subscriber,organic_search,Other,Sales,"Industry shows ""Other"""
+P003861,lead,organic_search,Other,Operations,"Industry shows ""Other"""
+P003877,marketingqualifiedlead,product_signup,Other,,"Industry shows ""Other"""
+P003878,lead,product_signup,Other,Sales,"Industry shows ""Other"""
+P003889,customer,event,Other,Marketing,"Industry shows ""Other"""
+P003890,customer,organic_search,Other,Founder or owner,"Industry shows ""Other"""
+P003931,customer,product_signup,Other,Marketing,"Industry shows ""Other"""
+P003936,customer,product_signup,Other,Communications,"Industry shows ""Other"""
+P003937,customer,paid_social,Other,Sales,"Industry shows ""Other"""
+P003938,customer,product_signup,Other,,"Industry shows ""Other"""
+P003981,customer,organic_search,Other,Communications,"Industry shows ""Other"""
+P003982,customer,product_signup,Other,Sales,"Industry shows ""Other"""
+P003983,customer,paid_social,Other,Content,"Industry shows ""Other"""
+P004000,customer,product_signup,Other,Sales,"Industry shows ""Other"""
+P004001,customer,webinar,Other,Other,"Industry shows ""Other"""
+P004002,customer,(no source),Other,Learning and development,"Industry shows ""Other"""
+P004010,customer,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P004050,marketingqualifiedlead,(no source),Other,Content,"Industry shows ""Other"""
+P004051,lead,paid_social,Other,Content,"Industry shows ""Other"""
+P004116,customer,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P004151,customer,product_signup,Other,Learning and development,"Industry shows ""Other"""
+P004152,customer,product_signup,Other,Operations,"Industry shows ""Other"""
+P004191,marketingqualifiedlead,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P004192,subscriber,product_signup,Other,Content,"Industry shows ""Other"""
+P004193,lead,product_signup,Other,Marketing,"Industry shows ""Other"""
+P004205,lead,product_signup,Other,Content,"Industry shows ""Other"""
+P004213,subscriber,product_signup,Other,Marketing,"Industry shows ""Other"""
+P004214,subscriber,paid_social,Other,Content,"Industry shows ""Other"""
+P004223,subscriber,organic_search,Other,,"Industry shows ""Other"""
+P004224,subscriber,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P004232,customer,organic_search,Other,Learning and development,"Industry shows ""Other"""
+P004233,customer,product_signup,Other,Marketing,"Industry shows ""Other"""
+P004236,customer,(no source),Other,Founder or owner,"Industry shows ""Other"""
+P004238,customer,organic_search,Other,Learning and development,"Industry shows ""Other"""
+P004239,customer,product_signup,Other,Operations,"Industry shows ""Other"""
+P004264,subscriber,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P004299,marketingqualifiedlead,referral,Other,Content,"Industry shows ""Other"""
+P004315,subscriber,product_signup,Other,Learning and development,"Industry shows ""Other"""
+P004316,lead,(no source),Other,Marketing,"Industry shows ""Other"""
+P004317,marketingqualifiedlead,product_signup,Other,Communications,"Industry shows ""Other"""
+P004400,customer,product_signup,Other,Marketing,"Industry shows ""Other"""
+P004401,customer,paid_social,Other,Communications,"Industry shows ""Other"""
+P004402,customer,product_signup,Other,Content,"Industry shows ""Other"""
+P004418,customer,(no source),Other,Operations,"Industry shows ""Other"""
+P004419,customer,paid_social,Other,Operations,"Industry shows ""Other"""
+P004446,customer,organic_search,Other,Founder or owner,"Industry shows ""Other"""
+P004447,customer,webinar,Other,Communications,"Industry shows ""Other"""
+P004448,customer,(no source),Other,Operations,"Industry shows ""Other"""
+P004449,customer,product_signup,Other,,"Industry shows ""Other"""
+P004450,customer,product_signup,Other,Communications,"Industry shows ""Other"""
+P004451,customer,product_signup,Other,Marketing,"Industry shows ""Other"""
+P004452,customer,product_signup,Other,,"Industry shows ""Other"""
+P004457,subscriber,webinar,Other,Founder or owner,"Industry shows ""Other"""
+P004480,lead,product_signup,Other,,"Industry shows ""Other"""
+P004481,subscriber,product_signup,Other,,"Industry shows ""Other"""
+P004491,marketingqualifiedlead,organic_search,Other,Learning and development,"Industry shows ""Other"""
+P004492,subscriber,product_signup,Other,Content,"Industry shows ""Other"""
+P004515,lead,webinar,Other,Marketing,"Industry shows ""Other"""
+P004516,subscriber,product_signup,Other,,"Industry shows ""Other"""
+P004526,marketingqualifiedlead,product_signup,Other,,"Industry shows ""Other"""
+P004542,customer,(no source),Other,Marketing,"Industry shows ""Other"""
+P004543,customer,webinar,Other,Content,"Industry shows ""Other"""
+P004612,customer,product_signup,Other,Content,"Industry shows ""Other"""
+P004614,customer,product_signup,Other,,"Industry shows ""Other"""
+P004615,customer,paid_social,Other,Communications,"Industry shows ""Other"""
+P004616,customer,product_signup,Other,,"Industry shows ""Other"""
+P004617,customer,organic_search,Other,Communications,"Industry shows ""Other"""
+P004655,customer,product_signup,Other,Content,"Industry shows ""Other"""
+P004705,customer,event,Other,Operations,"Industry shows ""Other"""
+P004706,customer,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P004708,customer,(no source),Other,Communications,"Industry shows ""Other"""
+P004709,customer,product_signup,Other,Communications,"Industry shows ""Other"""
+P004710,customer,referral,Other,Communications,"Industry shows ""Other"""
+P004713,customer,product_signup,Other,Marketing,"Industry shows ""Other"""
+P004714,customer,paid_social,Other,Founder or owner,"Industry shows ""Other"""
+P004718,customer,event,Other,Operations,"Industry shows ""Other"""
+P004722,customer,paid_social,Other,Marketing,"Industry shows ""Other"""
+P004732,subscriber,product_signup,Other,Communications,"Industry shows ""Other"""
+P004761,customer,product_signup,Other,Communications,"Industry shows ""Other"""
+P004762,customer,referral,Other,,"Industry shows ""Other"""
+P004764,customer,product_signup,Other,Marketing,"Industry shows ""Other"""
+P004765,customer,product_signup,Other,Communications,"Industry shows ""Other"""
+P004766,customer,(no source),Other,Sales,"Industry shows ""Other"""
+P004769,customer,product_signup,Other,Learning and development,"Industry shows ""Other"""
+P004771,customer,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P004772,customer,product_signup,Other,Communications,"Industry shows ""Other"""
+P004814,subscriber,webinar,Other,Learning and development,"Industry shows ""Other"""
+P004815,marketingqualifiedlead,product_signup,Other,Content,"Industry shows ""Other"""
+P004816,lead,(no source),Other,Sales,"Industry shows ""Other"""
+P004818,customer,event,Other,Founder or owner,"Industry shows ""Other"""
+P004827,customer,webinar,Other,Content,"Industry shows ""Other"""
+P004829,customer,paid_social,Other,Sales,"Industry shows ""Other"""
+P004862,customer,product_signup,Other,Communications,"Industry shows ""Other"""
+P004863,customer,product_signup,Other,Operations,"Industry shows ""Other"""
+P004864,customer,product_signup,Other,Sales,"Industry shows ""Other"""
+P004904,customer,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P004907,customer,product_signup,Other,Operations,"Industry shows ""Other"""
+P004909,customer,(no source),Other,Content,"Industry shows ""Other"""
+P004910,customer,product_signup,Other,,"Industry shows ""Other"""
+P004911,customer,organic_search,Other,Learning and development,"Industry shows ""Other"""
+P004912,customer,referral,Other,Operations,"Industry shows ""Other"""
+P004927,customer,paid_social,Other,Content,"Industry shows ""Other"""
+P004928,customer,paid_social,Other,Founder or owner,"Industry shows ""Other"""
+P005037,lead,product_signup,Other,Content,"Industry shows ""Other"""
+P005038,subscriber,webinar,Other,Operations,"Industry shows ""Other"""
+P005039,marketingqualifiedlead,product_signup,Other,Communications,"Industry shows ""Other"""
+P005059,marketingqualifiedlead,organic_search,Other,Marketing,"Industry shows ""Other"""
+P005060,lead,paid_social,Other,Content,"Industry shows ""Other"""
+P005065,subscriber,paid_social,Other,Communications,"Industry shows ""Other"""
+P005066,subscriber,organic_search,Other,Sales,"Industry shows ""Other"""
+P005067,lead,event,Other,Other,"Industry shows ""Other"""
+P005076,lead,product_signup,Other,Sales,"Industry shows ""Other"""
+P005077,marketingqualifiedlead,(no source),Other,,"Industry shows ""Other"""
+P005078,customer,(no source),Other,Marketing,"Industry shows ""Other"""
+P005122,customer,product_signup,Other,,"Industry shows ""Other"""
+P005123,customer,event,Other,Marketing,"Industry shows ""Other"""
+P005192,customer,referral,Other,Operations,"Industry shows ""Other"""
+P005195,customer,webinar,Other,Content,"Industry shows ""Other"""
+P005196,customer,product_signup,Other,Other,"Industry shows ""Other"""
+P005197,customer,paid_social,Other,Content,"Industry shows ""Other"""
+P005198,customer,organic_search,Other,Sales,"Industry shows ""Other"""
+P005199,customer,referral,Other,,"Industry shows ""Other"""
+P005200,customer,event,Other,Content,"Industry shows ""Other"""
+P005201,customer,(no source),Other,Learning and development,"Industry shows ""Other"""
+P005216,lead,product_signup,Other,Learning and development,"Industry shows ""Other"""
+P005217,customer,paid_social,Other,Marketing,"Industry shows ""Other"""
+P005218,lead,product_signup,Other,Other,"Industry shows ""Other"""
+P005222,customer,product_signup,Other,Marketing,"Industry shows ""Other"""
+P005277,customer,(no source),Other,Learning and development,"Industry shows ""Other"""
+P005278,customer,product_signup,Other,,"Industry shows ""Other"""
+P005279,customer,paid_social,Other,Communications,"Industry shows ""Other"""
+P005281,customer,(no source),Other,Operations,"Industry shows ""Other"""
+P005312,subscriber,webinar,Other,Founder or owner,"Industry shows ""Other"""
+P005318,subscriber,product_signup,Other,Content,"Industry shows ""Other"""
+P005319,subscriber,referral,Other,Learning and development,"Industry shows ""Other"""
+P005320,lead,product_signup,Other,Other,"Industry shows ""Other"""
+P005321,subscriber,product_signup,Other,Operations,"Industry shows ""Other"""
+P005348,customer,product_signup,Other,Content,"Industry shows ""Other"""
+P005368,customer,organic_search,Other,Content,"Industry shows ""Other"""
+P005369,customer,product_signup,Other,,"Industry shows ""Other"""
+P005371,customer,(no source),Other,Operations,"Industry shows ""Other"""
+P005372,customer,product_signup,Other,Marketing,"Industry shows ""Other"""
+P005377,customer,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P005391,customer,product_signup,Other,Learning and development,"Industry shows ""Other"""
+P005392,customer,product_signup,Other,Communications,"Industry shows ""Other"""
+P005395,customer,product_signup,Other,Sales,"Industry shows ""Other"""
+P005396,customer,product_signup,Other,Marketing,"Industry shows ""Other"""
+P005411,customer,organic_search,Other,Founder or owner,"Industry shows ""Other"""
+P005412,customer,product_signup,Other,Other,"Industry shows ""Other"""
+P005417,subscriber,product_signup,Other,Other,"Industry shows ""Other"""
+P005473,lead,event,Other,Content,"Industry shows ""Other"""
+P005474,subscriber,product_signup,Other,Learning and development,"Industry shows ""Other"""
+P005526,subscriber,product_signup,Other,Communications,"Industry shows ""Other"""
+P005527,subscriber,product_signup,Other,,"Industry shows ""Other"""
+P005528,subscriber,product_signup,Other,Operations,"Industry shows ""Other"""
+P005529,customer,product_signup,Other,,"Industry shows ""Other"""
+P005530,customer,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P005531,customer,product_signup,Other,Marketing,"Industry shows ""Other"""
+P005532,customer,product_signup,Other,,"Industry shows ""Other"""
+P005545,customer,product_signup,Other,Operations,"Industry shows ""Other"""
+P005546,customer,(no source),Other,Learning and development,"Industry shows ""Other"""
+P005585,customer,product_signup,Other,Content,"Industry shows ""Other"""
+P005607,customer,(no source),Other,Sales,"Industry shows ""Other"""
+P005608,customer,(no source),Other,Marketing,"Industry shows ""Other"""
+P005609,customer,product_signup,Other,Communications,"Industry shows ""Other"""
+P005610,customer,product_signup,Other,Learning and development,"Industry shows ""Other"""
+P005611,customer,webinar,Other,Learning and development,"Industry shows ""Other"""
+P005612,customer,(no source),Other,Sales,"Industry shows ""Other"""
+P005613,customer,product_signup,Other,Content,"Industry shows ""Other"""
+P005614,customer,paid_social,Other,Operations,"Industry shows ""Other"""
+P005704,customer,paid_social,Other,Operations,"Industry shows ""Other"""
+P005705,customer,product_signup,Other,Learning and development,"Industry shows ""Other"""
+P005706,customer,organic_search,Other,Founder or owner,"Industry shows ""Other"""
+P005710,customer,product_signup,Other,Content,"Industry shows ""Other"""
+P005711,customer,product_signup,Other,Learning and development,"Industry shows ""Other"""
+P005712,customer,product_signup,Other,Learning and development,"Industry shows ""Other"""
+P005713,customer,referral,Other,Content,"Industry shows ""Other"""
+P005714,customer,webinar,Other,Other,"Industry shows ""Other"""
+P005716,customer,paid_social,Other,Communications,"Industry shows ""Other"""
+P005805,customer,(no source),Other,Sales,"Industry shows ""Other"""
+P005831,customer,paid_social,Other,Learning and development,"Industry shows ""Other"""
+P005832,customer,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P005833,customer,organic_search,Other,Learning and development,"Industry shows ""Other"""
+P005859,subscriber,paid_social,Other,Content,"Industry shows ""Other"""
+P005860,subscriber,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P005946,marketingqualifiedlead,product_signup,Other,,"Industry shows ""Other"""
+P005948,subscriber,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P006004,customer,(no source),Other,Communications,"Industry shows ""Other"""
+P006024,subscriber,referral,Other,Operations,"Industry shows ""Other"""
+P006025,lead,product_signup,Other,,"Industry shows ""Other"""
+P006091,customer,product_signup,Other,,"Industry shows ""Other"""
+P006092,marketingqualifiedlead,webinar,Other,Communications,"Industry shows ""Other"""
+P006093,lead,(no source),Other,Communications,"Industry shows ""Other"""
+P006115,subscriber,product_signup,Other,Content,"Industry shows ""Other"""
+P006117,lead,product_signup,Other,,"Industry shows ""Other"""
+P006136,customer,(no source),Other,Marketing,"Industry shows ""Other"""
+P006137,customer,paid_social,Other,Content,"Industry shows ""Other"""
+P006138,customer,paid_social,Other,Learning and development,"Industry shows ""Other"""
+P006139,customer,organic_search,Other,Communications,"Industry shows ""Other"""
+P006140,customer,(no source),Other,Founder or owner,"Industry shows ""Other"""
+P006141,customer,paid_social,Other,Communications,"Industry shows ""Other"""
+P006170,customer,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P006195,customer,product_signup,Other,Sales,"Industry shows ""Other"""
+P006196,customer,product_signup,Other,Marketing,"Industry shows ""Other"""
+P006236,customer,organic_search,Other,Operations,"Industry shows ""Other"""
+P006248,marketingqualifiedlead,product_signup,Other,Marketing,"Industry shows ""Other"""
+P006249,subscriber,webinar,Other,Founder or owner,"Industry shows ""Other"""
+P006293,customer,organic_search,Other,Content,"Industry shows ""Other"""
+P006295,customer,event,Other,Communications,"Industry shows ""Other"""
+P006296,customer,product_signup,Other,,"Industry shows ""Other"""
+P006297,customer,event,Other,Content,"Industry shows ""Other"""
+P006298,customer,webinar,Other,Marketing,"Industry shows ""Other"""
+P006299,customer,organic_search,Other,Learning and development,"Industry shows ""Other"""
+P006315,subscriber,product_signup,Other,,"Industry shows ""Other"""
+P006316,subscriber,paid_social,Other,Marketing,"Industry shows ""Other"""
+P006317,lead,organic_search,Other,Learning and development,"Industry shows ""Other"""
+P006354,customer,product_signup,Other,Operations,"Industry shows ""Other"""
+P006355,customer,product_signup,Other,Sales,"Industry shows ""Other"""
+P006364,marketingqualifiedlead,organic_search,Other,Sales,"Industry shows ""Other"""
+P006378,customer,event,Other,Marketing,"Industry shows ""Other"""
+P006379,customer,referral,Other,Founder or owner,"Industry shows ""Other"""
+P006380,customer,product_signup,Other,,"Industry shows ""Other"""
+P006410,subscriber,(no source),Other,Marketing,"Industry shows ""Other"""
+P006411,lead,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P006438,customer,(no source),Other,Content,"Industry shows ""Other"""
+P006439,customer,paid_social,Other,Communications,"Industry shows ""Other"""
+P006440,customer,product_signup,Other,Content,"Industry shows ""Other"""
+P006467,subscriber,product_signup,Other,Content,"Industry shows ""Other"""
+P006468,subscriber,organic_search,Other,Learning and development,"Industry shows ""Other"""
+P006485,lead,(no source),Other,Learning and development,"Industry shows ""Other"""
+P006486,subscriber,referral,Other,Content,"Industry shows ""Other"""
+P006503,customer,product_signup,Other,Marketing,"Industry shows ""Other"""
+P006508,customer,product_signup,Other,Operations,"Industry shows ""Other"""
+P006509,customer,product_signup,Other,Content,"Industry shows ""Other"""
+P006511,customer,referral,Other,Content,"Industry shows ""Other"""
+P006530,customer,product_signup,Other,,"Industry shows ""Other"""
+P006532,customer,product_signup,Other,,"Industry shows ""Other"""
+P006533,customer,product_signup,Other,,"Industry shows ""Other"""
+P006534,customer,product_signup,Other,Content,"Industry shows ""Other"""
+P006536,customer,webinar,Other,Sales,"Industry shows ""Other"""
+P006537,customer,product_signup,Other,Communications,"Industry shows ""Other"""
+P006580,customer,product_signup,Other,Sales,"Industry shows ""Other"""
+P006584,customer,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P006591,subscriber,product_signup,Other,Learning and development,"Industry shows ""Other"""
+P006594,customer,product_signup,Other,Marketing,"Industry shows ""Other"""
+P006613,customer,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P006637,customer,product_signup,Other,Communications,"Industry shows ""Other"""
+P006640,subscriber,product_signup,Other,Marketing,"Industry shows ""Other"""
+P006668,customer,product_signup,Other,,"Industry shows ""Other"""
+P006675,customer,product_signup,Other,Content,"Industry shows ""Other"""
+P006676,customer,product_signup,Other,Operations,"Industry shows ""Other"""
+P006682,customer,product_signup,Other,Learning and development,"Industry shows ""Other"""
+P006689,customer,product_signup,Other,Communications,"Industry shows ""Other"""
+P006698,customer,product_signup,Other,Learning and development,"Industry shows ""Other"""
+P006707,customer,product_signup,Other,,"Industry shows ""Other"""
+P006718,subscriber,product_signup,Other,,"Industry shows ""Other"""
+P006725,marketingqualifiedlead,product_signup,Other,Sales,"Industry shows ""Other"""
+P006726,lead,product_signup,Other,Operations,"Industry shows ""Other"""
+P006741,customer,product_signup,Other,Communications,"Industry shows ""Other"""
+P006746,customer,product_signup,Other,Marketing,"Industry shows ""Other"""
+P006758,subscriber,product_signup,Other,Content,"Industry shows ""Other"""
+P006766,customer,product_signup,Other,Founder or owner,"Industry shows ""Other"""
+P006770,lead,product_signup,Other,Marketing,"Industry shows ""Other"""
+P006785,customer,product_signup,Other,Marketing,"Industry shows ""Other"""
+P006789,customer,product_signup,Other,Marketing,"Industry shows ""Other"""
+P006803,customer,product_signup,Other,Learning and development,"Industry shows ""Other"""
+P006804,customer,product_signup,Other,,"Industry shows ""Other"""
+P006812,customer,product_signup,Other,Other,"Industry shows ""Other"""
+P006814,subscriber,product_signup,Other,Sales,"Industry shows ""Other"""
+P006818,lead,product_signup,Other,Sales,"Industry shows ""Other"""
+P000018,customer,product_signup,Professional services,,Role blank
+P000045,customer,product_signup,Retail,,Role blank
+P000054,lead,webinar,Media and publishing,,Role blank
+P000068,customer,paid_social,Nonprofit,,Role blank
+P000071,customer,product_signup,Professional services,,Role blank
+P000152,customer,product_signup,Software,,Role blank
+P000153,customer,product_signup,Software,,Role blank
+P000163,subscriber,webinar,Healthcare,,Role blank
+P000169,customer,product_signup,Marketing agency,,Role blank
+P000177,customer,product_signup,Retail,,Role blank
+P000193,lead,product_signup,Healthcare,,Role blank
+P000203,customer,product_signup,Nonprofit,,Role blank
+P000204,lead,paid_social,Healthcare,,Role blank
+P000221,customer,product_signup,Retail,,Role blank
+P000222,customer,organic_search,Retail,,Role blank
+P000225,customer,organic_search,Marketing agency,,Role blank
+P000244,customer,product_signup,Healthcare,,Role blank
+P000268,customer,product_signup,Education,,Role blank
+P000293,customer,product_signup,Education,,Role blank
+P000299,customer,paid_social,Media and publishing,,Role blank
+P000307,customer,product_signup,Software,,Role blank
+P000312,customer,product_signup,Software,,Role blank
+P000322,customer,product_signup,Nonprofit,,Role blank
+P000331,customer,paid_social,Professional services,,Role blank
+P000335,customer,product_signup,Professional services,,Role blank
+P000366,customer,product_signup,Marketing agency,,Role blank
+P000369,customer,product_signup,Software,,Role blank
+P000387,subscriber,(no source),Media and publishing,,Role blank
+P000391,customer,product_signup,Retail,,Role blank
+P000437,customer,product_signup,Education,,Role blank
+P000443,subscriber,product_signup,Media and publishing,,Role blank
+P000457,customer,product_signup,Marketing agency,,Role blank
+P000474,customer,organic_search,Retail,,Role blank
+P000481,subscriber,event,Healthcare,,Role blank
+P000487,marketingqualifiedlead,product_signup,Marketing agency,,Role blank
+P000504,customer,product_signup,Healthcare,,Role blank
+P000505,customer,product_signup,Healthcare,,Role blank
+P000506,customer,product_signup,Healthcare,,Role blank
+P000515,lead,product_signup,Retail,,Role blank
+P000522,customer,product_signup,Software,,Role blank
+P000535,subscriber,product_signup,Software,,Role blank
+P000538,customer,organic_search,Marketing agency,,Role blank
+P000540,customer,product_signup,Software,,Role blank
+P000563,customer,referral,Professional services,,Role blank
+P000565,customer,product_signup,Retail,,Role blank
+P000570,customer,product_signup,Healthcare,,Role blank
+P000575,customer,product_signup,Healthcare,,Role blank
+P000590,customer,product_signup,Professional services,,Role blank
+P000603,customer,product_signup,Software,,Role blank
+P000616,customer,(no source),Professional services,,Role blank
+P000621,customer,product_signup,Nonprofit,,Role blank
+P000630,lead,organic_search,Education,,Role blank
+P000665,lead,product_signup,Media and publishing,,Role blank
+P000667,marketingqualifiedlead,product_signup,Media and publishing,,Role blank
+P000714,customer,product_signup,Healthcare,,Role blank
+P000721,customer,product_signup,Software,,Role blank
+P000750,customer,product_signup,Marketing agency,,Role blank
+P000754,marketingqualifiedlead,product_signup,Nonprofit,,Role blank
+P000757,customer,product_signup,Professional services,,Role blank
+P000771,customer,product_signup,Professional services,,Role blank
+P000784,customer,webinar,Professional services,,Role blank
+P000798,customer,product_signup,Retail,,Role blank
+P000825,customer,product_signup,Healthcare,,Role blank
+P000826,customer,product_signup,Healthcare,,Role blank
+P000830,customer,product_signup,Healthcare,,Role blank
+P000831,lead,product_signup,Healthcare,,Role blank
+P000845,customer,(no source),Software,,Role blank
+P000847,customer,product_signup,Marketing agency,,Role blank
+P000851,customer,product_signup,Nonprofit,,Role blank
+P000873,customer,product_signup,Nonprofit,,Role blank
+P000884,customer,paid_social,Nonprofit,,Role blank
+P000890,customer,product_signup,Retail,,Role blank
+P000893,customer,product_signup,Retail,,Role blank
+P000904,lead,product_signup,Software,,Role blank
+P000930,customer,product_signup,Education,,Role blank
+P000944,customer,product_signup,Education,,Role blank
+P000951,lead,paid_social,Marketing agency,,Role blank
+P000955,customer,product_signup,Healthcare,,Role blank
+P000973,marketingqualifiedlead,product_signup,Retail,,Role blank
+P000977,customer,product_signup,Healthcare,,Role blank
+P000982,customer,organic_search,Healthcare,,Role blank
+P000995,lead,webinar,Marketing agency,,Role blank
+P001009,customer,product_signup,Healthcare,,Role blank
+P001018,customer,product_signup,Marketing agency,,Role blank
+P001029,customer,product_signup,Retail,,Role blank
+P001041,customer,product_signup,Education,,Role blank
+P001046,customer,paid_social,Retail,,Role blank
+P001051,customer,product_signup,Professional services,,Role blank
+P001055,customer,product_signup,Education,,Role blank
+P001071,subscriber,product_signup,Professional services,,Role blank
+P001092,customer,product_signup,Media and publishing,,Role blank
+P001094,customer,paid_social,Software,,Role blank
+P001130,customer,product_signup,Retail,,Role blank
+P001132,customer,product_signup,Retail,,Role blank
+P001137,customer,product_signup,Retail,,Role blank
+P001141,customer,paid_social,Marketing agency,,Role blank
+P001149,customer,product_signup,Education,,Role blank
+P001177,lead,product_signup,Software,,Role blank
+P001189,customer,product_signup,Retail,,Role blank
+P001205,lead,product_signup,Marketing agency,,Role blank
+P001207,subscriber,organic_search,Healthcare,,Role blank
+P001220,customer,organic_search,Media and publishing,,Role blank
+P001223,customer,referral,Media and publishing,,Role blank
+P001241,customer,product_signup,Nonprofit,,Role blank
+P001266,customer,product_signup,Professional services,,Role blank
+P001271,customer,product_signup,Media and publishing,,Role blank
+P001279,subscriber,referral,Media and publishing,,Role blank
+P001281,marketingqualifiedlead,product_signup,Education,,Role blank
+P001294,customer,organic_search,Software,,Role blank
+P001309,customer,product_signup,Software,,Role blank
+P001329,customer,product_signup,Media and publishing,,Role blank
+P001350,customer,paid_social,Media and publishing,,Role blank
+P001392,customer,product_signup,Healthcare,,Role blank
+P001400,customer,product_signup,Media and publishing,,Role blank
+P001421,subscriber,product_signup,Retail,,Role blank
+P001434,lead,product_signup,Software,,Role blank
+P001454,customer,paid_social,Retail,,Role blank
+P001461,customer,webinar,Software,,Role blank
+P001471,lead,product_signup,Healthcare,,Role blank
+P001494,customer,product_signup,Marketing agency,,Role blank
+P001504,customer,product_signup,Professional services,,Role blank
+P001529,customer,paid_social,Software,,Role blank
+P001536,customer,product_signup,Nonprofit,,Role blank
+P001545,customer,product_signup,Nonprofit,,Role blank
+P001553,lead,product_signup,Retail,,Role blank
+P001555,customer,product_signup,Retail,,Role blank
+P001561,customer,product_signup,Media and publishing,,Role blank
+P001563,customer,product_signup,Nonprofit,,Role blank
+P001569,customer,product_signup,Software,,Role blank
+P001602,customer,product_signup,Education,,Role blank
+P001607,customer,product_signup,Retail,,Role blank
+P001616,marketingqualifiedlead,paid_social,Media and publishing,,Role blank
+P001619,customer,product_signup,Education,,Role blank
+P001641,customer,product_signup,Marketing agency,,Role blank
+P001682,customer,product_signup,Nonprofit,,Role blank
+P001684,customer,product_signup,Healthcare,,Role blank
+P001688,customer,paid_social,Professional services,,Role blank
+P001717,customer,paid_social,Marketing agency,,Role blank
+P001739,customer,product_signup,Software,,Role blank
+P001753,customer,product_signup,Professional services,,Role blank
+P001779,customer,product_signup,Nonprofit,,Role blank
+P001781,customer,product_signup,Nonprofit,,Role blank
+P001784,customer,product_signup,Nonprofit,,Role blank
+P001787,customer,product_signup,Nonprofit,,Role blank
+P001820,customer,product_signup,Retail,,Role blank
+P001865,customer,product_signup,Marketing agency,,Role blank
+P001880,subscriber,product_signup,Media and publishing,,Role blank
+P001887,customer,organic_search,Software,,Role blank
+P001899,customer,paid_social,Healthcare,,Role blank
+P001909,subscriber,product_signup,Healthcare,,Role blank
+P001914,marketingqualifiedlead,product_signup,Healthcare,,Role blank
+P001917,customer,product_signup,Nonprofit,,Role blank
+P001933,customer,product_signup,Nonprofit,,Role blank
+P001943,customer,product_signup,Retail,,Role blank
+P001953,subscriber,product_signup,Marketing agency,,Role blank
+P001959,customer,product_signup,Professional services,,Role blank
+P001976,customer,paid_social,Software,,Role blank
+P001979,customer,product_signup,Software,,Role blank
+P001998,marketingqualifiedlead,product_signup,Marketing agency,,Role blank
+P002012,customer,product_signup,Retail,,Role blank
+P002039,customer,(no source),Media and publishing,,Role blank
+P002050,customer,webinar,Retail,,Role blank
+P002054,customer,product_signup,Retail,,Role blank
+P002064,customer,product_signup,Retail,,Role blank
+P002072,customer,product_signup,Media and publishing,,Role blank
+P002088,customer,product_signup,Professional services,,Role blank
+P002093,customer,paid_social,Retail,,Role blank
+P002140,customer,product_signup,Media and publishing,,Role blank
+P002143,marketingqualifiedlead,product_signup,Marketing agency,,Role blank
+P002165,customer,product_signup,Software,,Role blank
+P002192,customer,product_signup,Nonprofit,,Role blank
+P002199,lead,product_signup,Retail,,Role blank
+P002208,customer,organic_search,Professional services,,Role blank
+P002217,customer,organic_search,Professional services,,Role blank
+P002222,customer,organic_search,Professional services,,Role blank
+P002241,customer,product_signup,Nonprofit,,Role blank
+P002292,marketingqualifiedlead,product_signup,Software,,Role blank
+P002301,customer,product_signup,Education,,Role blank
+P002302,customer,product_signup,Education,,Role blank
+P002308,customer,product_signup,Retail,,Role blank
+P002328,customer,referral,Nonprofit,,Role blank
+P002331,customer,organic_search,Nonprofit,,Role blank
+P002334,subscriber,organic_search,Retail,,Role blank
+P002346,customer,product_signup,Software,,Role blank
+P002352,customer,webinar,Marketing agency,,Role blank
+P002365,customer,product_signup,Professional services,,Role blank
+P002384,customer,product_signup,Retail,,Role blank
+P002385,subscriber,webinar,Retail,,Role blank
+P002403,subscriber,product_signup,Professional services,,Role blank
+P002419,customer,product_signup,Education,,Role blank
+P002441,customer,product_signup,Nonprofit,,Role blank
+P002448,lead,paid_social,Marketing agency,,Role blank
+P002467,customer,product_signup,Nonprofit,,Role blank
+P002475,customer,webinar,Software,,Role blank
+P002485,subscriber,organic_search,Software,,Role blank
+P002488,subscriber,product_signup,Retail,,Role blank
+P002541,customer,organic_search,Marketing agency,,Role blank
+P002547,customer,product_signup,Education,,Role blank
+P002553,customer,product_signup,Education,,Role blank
+P002617,customer,product_signup,Software,,Role blank
+P002620,customer,event,Healthcare,,Role blank
+P002625,subscriber,product_signup,Education,,Role blank
+P002639,lead,paid_social,Professional services,,Role blank
+P002659,marketingqualifiedlead,product_signup,Healthcare,,Role blank
+P002677,customer,product_signup,Education,,Role blank
+P002687,marketingqualifiedlead,product_signup,Retail,,Role blank
+P002732,subscriber,product_signup,Professional services,,Role blank
+P002736,customer,product_signup,Education,,Role blank
+P002748,customer,product_signup,Marketing agency,,Role blank
+P002751,customer,referral,Healthcare,,Role blank
+P002760,customer,product_signup,Nonprofit,,Role blank
+P002768,customer,product_signup,Nonprofit,,Role blank
+P002777,lead,product_signup,Marketing agency,,Role blank
+P002782,customer,product_signup,Marketing agency,,Role blank
+P002785,customer,product_signup,Healthcare,,Role blank
+P002789,customer,product_signup,Retail,,Role blank
+P002838,customer,product_signup,Education,,Role blank
+P002856,customer,product_signup,Education,,Role blank
+P002868,customer,product_signup,Education,,Role blank
+P002870,customer,event,Education,,Role blank
+P002873,customer,organic_search,Software,,Role blank
+P002881,customer,organic_search,Education,,Role blank
+P002904,customer,product_signup,Healthcare,,Role blank
+P002908,customer,product_signup,Nonprofit,,Role blank
+P002923,customer,product_signup,Marketing agency,,Role blank
+P002938,customer,organic_search,Education,,Role blank
+P002941,marketingqualifiedlead,referral,Healthcare,,Role blank
+P002955,customer,product_signup,Marketing agency,,Role blank
+P002958,customer,product_signup,Marketing agency,,Role blank
+P002982,subscriber,product_signup,Education,,Role blank
+P003016,customer,product_signup,Education,,Role blank
+P003024,subscriber,product_signup,Marketing agency,,Role blank
+P003026,subscriber,product_signup,Marketing agency,,Role blank
+P003031,marketingqualifiedlead,product_signup,Education,,Role blank
+P003053,customer,webinar,Retail,,Role blank
+P003075,customer,product_signup,Professional services,,Role blank
+P003103,customer,product_signup,Healthcare,,Role blank
+P003124,subscriber,webinar,Nonprofit,,Role blank
+P003132,customer,product_signup,Marketing agency,,Role blank
+P003136,customer,product_signup,Marketing agency,,Role blank
+P003148,customer,webinar,Marketing agency,,Role blank
+P003166,customer,product_signup,Marketing agency,,Role blank
+P003178,lead,product_signup,Nonprofit,,Role blank
+P003184,customer,product_signup,Nonprofit,,Role blank
+P003197,customer,product_signup,Retail,,Role blank
+P003201,lead,product_signup,Education,,Role blank
+P003211,lead,product_signup,Education,,Role blank
+P003268,customer,product_signup,Professional services,,Role blank
+P003287,customer,product_signup,Retail,,Role blank
+P003326,lead,product_signup,Retail,,Role blank
+P003332,customer,product_signup,Education,,Role blank
+P003347,lead,referral,Education,,Role blank
+P003365,customer,webinar,Retail,,Role blank
+P003368,marketingqualifiedlead,product_signup,Nonprofit,,Role blank
+P003413,customer,product_signup,Software,,Role blank
+P003450,customer,product_signup,Healthcare,,Role blank
+P003452,customer,product_signup,Healthcare,,Role blank
+P003453,customer,product_signup,Healthcare,,Role blank
+P003459,marketingqualifiedlead,product_signup,Education,,Role blank
+P003470,customer,paid_social,Healthcare,,Role blank
+P003484,customer,product_signup,Marketing agency,,Role blank
+P003543,lead,product_signup,Media and publishing,,Role blank
+P003550,customer,product_signup,Software,,Role blank
+P003562,lead,referral,Professional services,,Role blank
+P003564,subscriber,product_signup,Software,,Role blank
+P003591,customer,product_signup,Professional services,,Role blank
+P003605,marketingqualifiedlead,product_signup,Marketing agency,,Role blank
+P003633,customer,product_signup,Healthcare,,Role blank
+P003635,marketingqualifiedlead,paid_social,Education,,Role blank
+P003650,customer,organic_search,Nonprofit,,Role blank
+P003678,marketingqualifiedlead,product_signup,Software,,Role blank
+P003687,customer,product_signup,Nonprofit,,Role blank
+P003691,customer,product_signup,Education,,Role blank
+P003711,customer,organic_search,Professional services,,Role blank
+P003770,customer,product_signup,Healthcare,,Role blank
+P003781,customer,webinar,Retail,,Role blank
+P003801,lead,product_signup,Marketing agency,,Role blank
+P003806,subscriber,product_signup,Marketing agency,,Role blank
+P003829,customer,product_signup,Nonprofit,,Role blank
+P003831,customer,webinar,Marketing agency,,Role blank
+P003836,customer,product_signup,Marketing agency,,Role blank
+P003837,customer,product_signup,Marketing agency,,Role blank
+P003844,lead,product_signup,Healthcare,,Role blank
+P003875,customer,product_signup,Education,,Role blank
+P003899,customer,product_signup,Healthcare,,Role blank
+P003915,marketingqualifiedlead,product_signup,Nonprofit,,Role blank
+P003943,customer,product_signup,Healthcare,,Role blank
+P003944,customer,referral,Healthcare,,Role blank
+P003951,lead,product_signup,Nonprofit,,Role blank
+P003960,subscriber,product_signup,Nonprofit,,Role blank
+P003965,customer,product_signup,Nonprofit,,Role blank
+P003968,customer,product_signup,Professional services,,Role blank
+P003986,customer,organic_search,Nonprofit,,Role blank
+P004005,lead,product_signup,Marketing agency,,Role blank
+P004019,customer,product_signup,Software,,Role blank
+P004025,customer,product_signup,Education,,Role blank
+P004057,customer,product_signup,Professional services,,Role blank
+P004059,customer,product_signup,Retail,,Role blank
+P004063,customer,product_signup,Education,,Role blank
+P004085,lead,product_signup,Healthcare,,Role blank
+P004089,lead,product_signup,Media and publishing,,Role blank
+P004111,customer,product_signup,Education,,Role blank
+P004119,marketingqualifiedlead,paid_social,Healthcare,,Role blank
+P004135,subscriber,product_signup,Marketing agency,,Role blank
+P004136,subscriber,product_signup,Marketing agency,,Role blank
+P004200,marketingqualifiedlead,paid_social,Software,,Role blank
+P004249,lead,product_signup,Education,,Role blank
+P004295,customer,product_signup,Healthcare,,Role blank
+P004337,customer,product_signup,Nonprofit,,Role blank
+P004339,customer,product_signup,Nonprofit,,Role blank
+P004359,customer,product_signup,Media and publishing,,Role blank
+P004361,customer,product_signup,Media and publishing,,Role blank
+P004365,customer,product_signup,Healthcare,,Role blank
+P004368,customer,product_signup,Professional services,,Role blank
+P004372,customer,paid_social,Retail,,Role blank
+P004378,marketingqualifiedlead,product_signup,Marketing agency,,Role blank
+P004380,lead,referral,Healthcare,,Role blank
+P004391,marketingqualifiedlead,product_signup,Healthcare,,Role blank
+P004408,customer,product_signup,Nonprofit,,Role blank
+P004414,customer,product_signup,Media and publishing,,Role blank
+P004455,lead,product_signup,Marketing agency,,Role blank
+P004465,customer,product_signup,Marketing agency,,Role blank
+P004479,customer,(no source),Nonprofit,,Role blank
+P004483,customer,product_signup,Software,,Role blank
+P004484,customer,product_signup,Software,,Role blank
+P004489,customer,(no source),Software,,Role blank
+P004513,customer,product_signup,Retail,,Role blank
+P004519,customer,product_signup,Healthcare,,Role blank
+P004574,customer,product_signup,Healthcare,,Role blank
+P004579,customer,product_signup,Healthcare,,Role blank
+P004603,customer,product_signup,Retail,,Role blank
+P004629,marketingqualifiedlead,product_signup,Media and publishing,,Role blank
+P004637,customer,referral,Marketing agency,,Role blank
+P004639,customer,product_signup,Education,,Role blank
+P004686,customer,product_signup,Professional services,,Role blank
+P004692,customer,paid_social,Professional services,,Role blank
+P004698,customer,product_signup,Media and publishing,,Role blank
+P004701,customer,organic_search,Healthcare,,Role blank
+P004748,customer,(no source),Education,,Role blank
+P004783,customer,product_signup,Professional services,,Role blank
+P004794,customer,product_signup,Software,,Role blank
+P004802,customer,product_signup,Healthcare,,Role blank
+P004805,customer,product_signup,Healthcare,,Role blank
+P004809,lead,product_signup,Education,,Role blank
+P004819,lead,product_signup,Media and publishing,,Role blank
+P004832,customer,product_signup,Education,,Role blank
+P004843,customer,organic_search,Nonprofit,,Role blank
+P004869,lead,product_signup,Marketing agency,,Role blank
+P004875,customer,product_signup,Media and publishing,,Role blank
+P004925,customer,product_signup,Education,,Role blank
+P004943,customer,product_signup,Education,,Role blank
+P004951,customer,product_signup,Education,,Role blank
+P004957,subscriber,product_signup,Software,,Role blank
+P004959,customer,(no source),Healthcare,,Role blank
+P004965,customer,product_signup,Healthcare,,Role blank
+P004967,customer,product_signup,Healthcare,,Role blank
+P004973,lead,product_signup,Software,,Role blank
+P004976,subscriber,(no source),Professional services,,Role blank
+P004977,subscriber,product_signup,Professional services,,Role blank
+P005002,customer,product_signup,Media and publishing,,Role blank
+P005006,customer,product_signup,Media and publishing,,Role blank
+P005008,customer,product_signup,Media and publishing,,Role blank
+P005010,customer,paid_social,Media and publishing,,Role blank
+P005032,customer,product_signup,Education,,Role blank
+P005054,subscriber,paid_social,Nonprofit,,Role blank
+P005103,customer,product_signup,Retail,,Role blank
+P005134,lead,product_signup,Nonprofit,,Role blank
+P005148,customer,product_signup,Software,,Role blank
+P005160,customer,organic_search,Retail,,Role blank
+P005163,lead,product_signup,Marketing agency,,Role blank
+P005175,customer,organic_search,Professional services,,Role blank
+P005178,customer,product_signup,Media and publishing,,Role blank
+P005191,customer,product_signup,Nonprofit,,Role blank
+P005205,marketingqualifiedlead,webinar,Nonprofit,,Role blank
+P005208,customer,paid_social,Professional services,,Role blank
+P005213,customer,product_signup,Retail,,Role blank
+P005296,subscriber,product_signup,Healthcare,,Role blank
+P005365,subscriber,product_signup,Marketing agency,,Role blank
+P005387,customer,product_signup,Professional services,,Role blank
+P005420,customer,product_signup,Education,,Role blank
+P005424,customer,product_signup,Retail,,Role blank
+P005439,customer,product_signup,Nonprofit,,Role blank
+P005464,customer,product_signup,Professional services,,Role blank
+P005470,customer,product_signup,Nonprofit,,Role blank
+P005486,customer,paid_social,Education,,Role blank
+P005495,lead,product_signup,Marketing agency,,Role blank
+P005510,customer,product_signup,Retail,,Role blank
+P005515,customer,product_signup,Retail,,Role blank
+P005524,customer,referral,Retail,,Role blank
+P005605,subscriber,referral,Media and publishing,,Role blank
+P005615,customer,product_signup,Education,,Role blank
+P005666,customer,product_signup,Education,,Role blank
+P005693,lead,organic_search,Nonprofit,,Role blank
+P005722,customer,product_signup,Healthcare,,Role blank
+P005735,subscriber,referral,Retail,,Role blank
+P005739,customer,product_signup,Education,,Role blank
+P005756,customer,referral,Nonprofit,,Role blank
+P005758,customer,product_signup,Nonprofit,,Role blank
+P005774,customer,event,Software,,Role blank
+P005782,marketingqualifiedlead,product_signup,Education,,Role blank
+P005795,customer,organic_search,Professional services,,Role blank
+P005796,customer,product_signup,Professional services,,Role blank
+P005810,customer,organic_search,Healthcare,,Role blank
+P005812,customer,paid_social,Healthcare,,Role blank
+P005816,customer,product_signup,Healthcare,,Role blank
+P005829,customer,product_signup,Software,,Role blank
+P005834,customer,webinar,Nonprofit,,Role blank
+P005863,customer,product_signup,Software,,Role blank
+P005928,customer,webinar,Professional services,,Role blank
+P005949,subscriber,(no source),Media and publishing,,Role blank
+P005954,subscriber,product_signup,Retail,,Role blank
+P005993,customer,product_signup,Healthcare,,Role blank
+P006002,customer,product_signup,Media and publishing,,Role blank
+P006009,marketingqualifiedlead,organic_search,Retail,,Role blank
+P006010,customer,product_signup,Marketing agency,,Role blank
+P006013,customer,product_signup,Software,,Role blank
+P006018,lead,product_signup,Professional services,,Role blank
+P006074,subscriber,product_signup,Software,,Role blank
+P006077,customer,product_signup,Marketing agency,,Role blank
+P006080,lead,event,Marketing agency,,Role blank
+P006090,customer,product_signup,Nonprofit,,Role blank
+P006159,lead,product_signup,Healthcare,,Role blank
+P006172,subscriber,product_signup,Education,,Role blank
+P006205,marketingqualifiedlead,product_signup,Education,,Role blank
+P006211,customer,product_signup,Media and publishing,,Role blank
+P006238,customer,product_signup,Nonprofit,,Role blank
+P006243,customer,referral,Nonprofit,,Role blank
+P006245,customer,product_signup,Nonprofit,,Role blank
+P006252,customer,product_signup,Software,,Role blank
+P006255,customer,product_signup,Education,,Role blank
+P006271,customer,organic_search,Retail,,Role blank
+P006272,customer,product_signup,Retail,,Role blank
+P006358,customer,product_signup,Nonprofit,,Role blank
+P006372,customer,product_signup,Nonprofit,,Role blank
+P006373,marketingqualifiedlead,product_signup,Nonprofit,,Role blank
+P006377,subscriber,product_signup,Software,,Role blank
+P006389,customer,product_signup,Healthcare,,Role blank
+P006397,customer,product_signup,Media and publishing,,Role blank
+P006432,customer,referral,Nonprofit,,Role blank
+P006450,subscriber,product_signup,Media and publishing,,Role blank
+P006466,customer,product_signup,Software,,Role blank
+P006506,customer,event,Media and publishing,,Role blank
+P006512,customer,product_signup,Healthcare,,Role blank
+P006517,customer,product_signup,Media and publishing,,Role blank
+P006544,customer,product_signup,Software,,Role blank
+P006571,customer,product_signup,Marketing agency,,Role blank
+P006572,subscriber,product_signup,Healthcare,,Role blank
+P006574,customer,product_signup,Nonprofit,,Role blank
+P006579,customer,product_signup,Healthcare,,Role blank
+P006598,customer,product_signup,Marketing agency,,Role blank
+P006605,customer,product_signup,Media and publishing,,Role blank
+P006607,customer,product_signup,Software,,Role blank
+P006612,subscriber,product_signup,Education,,Role blank
+P006621,customer,product_signup,Healthcare,,Role blank
+P006626,customer,product_signup,Marketing agency,,Role blank
+P006646,customer,product_signup,Healthcare,,Role blank
+P006649,customer,product_signup,Healthcare,,Role blank
+P006651,customer,product_signup,Software,,Role blank
+P006655,subscriber,product_signup,Nonprofit,,Role blank
+P006658,customer,product_signup,Professional services,,Role blank
+P006670,marketingqualifiedlead,product_signup,Media and publishing,,Role blank
+P006672,customer,product_signup,Education,,Role blank
+P006680,lead,product_signup,Education,,Role blank
+P006685,subscriber,product_signup,Professional services,,Role blank
+P006686,customer,product_signup,Media and publishing,,Role blank
+P006697,customer,product_signup,Professional services,,Role blank
+P006700,customer,product_signup,Professional services,,Role blank
+P006702,subscriber,product_signup,Professional services,,Role blank
+P006704,customer,product_signup,Healthcare,,Role blank
+P006705,subscriber,product_signup,Healthcare,,Role blank
+P006712,customer,product_signup,Education,,Role blank
+P006716,customer,product_signup,Education,,Role blank
+P006720,marketingqualifiedlead,product_signup,Nonprofit,,Role blank
+P006733,lead,product_signup,Education,,Role blank
+P006742,customer,product_signup,Healthcare,,Role blank
+P006743,customer,product_signup,Healthcare,,Role blank
+P006744,subscriber,product_signup,Nonprofit,,Role blank
+P006745,marketingqualifiedlead,product_signup,Professional services,,Role blank
+P006755,lead,product_signup,Professional services,,Role blank
+P006779,customer,product_signup,Education,,Role blank
+P006781,marketingqualifiedlead,product_signup,Media and publishing,,Role blank
+P006787,customer,product_signup,Education,,Role blank
+P006788,customer,product_signup,Professional services,,Role blank
+P006815,customer,product_signup,Marketing agency,,Role blank
+P006817,customer,product_signup,Healthcare,,Role blank
+P000030,customer,organic_search,Healthcare,Other,"Role shows ""Other"""
+P000052,subscriber,product_signup,Education,Other,"Role shows ""Other"""
+P000072,customer,paid_social,Media and publishing,Other,"Role shows ""Other"""
+P000080,customer,product_signup,Professional services,Other,"Role shows ""Other"""
+P000105,customer,product_signup,Retail,Other,"Role shows ""Other"""
+P000124,customer,organic_search,Healthcare,Other,"Role shows ""Other"""
+P000255,lead,product_signup,Marketing agency,Other,"Role shows ""Other"""
+P000272,subscriber,product_signup,Education,Other,"Role shows ""Other"""
+P000327,subscriber,organic_search,Professional services,Other,"Role shows ""Other"""
+P000406,subscriber,product_signup,Retail,Other,"Role shows ""Other"""
+P000434,lead,product_signup,Healthcare,Other,"Role shows ""Other"""
+P000455,customer,product_signup,Marketing agency,Other,"Role shows ""Other"""
+P000513,lead,product_signup,Software,Other,"Role shows ""Other"""
+P000526,customer,product_signup,Professional services,Other,"Role shows ""Other"""
+P000539,customer,event,Software,Other,"Role shows ""Other"""
+P000577,customer,organic_search,Media and publishing,Other,"Role shows ""Other"""
+P000578,customer,product_signup,Media and publishing,Other,"Role shows ""Other"""
+P000641,subscriber,product_signup,Professional services,Other,"Role shows ""Other"""
+P000783,customer,product_signup,Professional services,Other,"Role shows ""Other"""
+P000882,customer,event,Nonprofit,Other,"Role shows ""Other"""
+P000891,customer,product_signup,Retail,Other,"Role shows ""Other"""
+P000910,customer,product_signup,Education,Other,"Role shows ""Other"""
+P000925,customer,organic_search,Marketing agency,Other,"Role shows ""Other"""
+P000960,customer,organic_search,Education,Other,"Role shows ""Other"""
+P000974,subscriber,product_signup,Professional services,Other,"Role shows ""Other"""
+P001042,customer,product_signup,Education,Other,"Role shows ""Other"""
+P001045,customer,product_signup,Retail,Other,"Role shows ""Other"""
+P001101,customer,paid_social,Education,Other,"Role shows ""Other"""
+P001118,customer,product_signup,Retail,Other,"Role shows ""Other"""
+P001193,customer,referral,Retail,Other,"Role shows ""Other"""
+P001203,marketingqualifiedlead,product_signup,Marketing agency,Other,"Role shows ""Other"""
+P001213,subscriber,paid_social,Education,Other,"Role shows ""Other"""
+P001278,subscriber,product_signup,Media and publishing,Other,"Role shows ""Other"""
+P001307,lead,product_signup,Media and publishing,Other,"Role shows ""Other"""
+P001517,subscriber,event,Healthcare,Other,"Role shows ""Other"""
+P001525,lead,paid_social,Retail,Other,"Role shows ""Other"""
+P001554,customer,referral,Retail,Other,"Role shows ""Other"""
+P001606,customer,product_signup,Retail,Other,"Role shows ""Other"""
+P001611,customer,product_signup,Retail,Other,"Role shows ""Other"""
+P001661,subscriber,event,Nonprofit,Other,"Role shows ""Other"""
+P001719,customer,product_signup,Marketing agency,Other,"Role shows ""Other"""
+P001760,customer,product_signup,Media and publishing,Other,"Role shows ""Other"""
+P001775,marketingqualifiedlead,organic_search,Professional services,Other,"Role shows ""Other"""
+P001777,marketingqualifiedlead,product_signup,Professional services,Other,"Role shows ""Other"""
+P001819,customer,product_signup,Retail,Other,"Role shows ""Other"""
+P001831,subscriber,organic_search,Nonprofit,Other,"Role shows ""Other"""
+P001883,customer,webinar,Media and publishing,Other,"Role shows ""Other"""
+P001930,customer,product_signup,Professional services,Other,"Role shows ""Other"""
+P001972,customer,product_signup,Software,Other,"Role shows ""Other"""
+P002011,customer,referral,Retail,Other,"Role shows ""Other"""
+P002080,customer,product_signup,Professional services,Other,"Role shows ""Other"""
+P002083,customer,product_signup,Software,Other,"Role shows ""Other"""
+P002094,lead,product_signup,Nonprofit,Other,"Role shows ""Other"""
+P002142,lead,product_signup,Marketing agency,Other,"Role shows ""Other"""
+P002170,marketingqualifiedlead,product_signup,Nonprofit,Other,"Role shows ""Other"""
+P002297,customer,organic_search,Marketing agency,Other,"Role shows ""Other"""
+P002298,customer,(no source),Marketing agency,Other,"Role shows ""Other"""
+P002333,lead,product_signup,Retail,Other,"Role shows ""Other"""
+P002415,customer,paid_social,Marketing agency,Other,"Role shows ""Other"""
+P002444,customer,referral,Retail,Other,"Role shows ""Other"""
+P002461,marketingqualifiedlead,product_signup,Nonprofit,Other,"Role shows ""Other"""
+P002539,customer,organic_search,Nonprofit,Other,"Role shows ""Other"""
+P002577,subscriber,product_signup,Nonprofit,Other,"Role shows ""Other"""
+P002592,customer,webinar,Media and publishing,Other,"Role shows ""Other"""
+P002624,subscriber,product_signup,Media and publishing,Other,"Role shows ""Other"""
+P002649,customer,product_signup,Nonprofit,Other,"Role shows ""Other"""
+P002713,customer,product_signup,Media and publishing,Other,"Role shows ""Other"""
+P002759,customer,product_signup,Nonprofit,Other,"Role shows ""Other"""
+P002771,customer,referral,Retail,Other,"Role shows ""Other"""
+P002817,customer,paid_social,Media and publishing,Other,"Role shows ""Other"""
+P002833,customer,product_signup,Software,Other,"Role shows ""Other"""
+P002935,customer,product_signup,Healthcare,Other,"Role shows ""Other"""
+P002937,customer,product_signup,Education,Other,"Role shows ""Other"""
+P002978,customer,product_signup,Software,Other,"Role shows ""Other"""
+P003055,customer,product_signup,Retail,Other,"Role shows ""Other"""
+P003072,customer,organic_search,Professional services,Other,"Role shows ""Other"""
+P003099,customer,product_signup,Software,Other,"Role shows ""Other"""
+P003123,lead,(no source),Nonprofit,Other,"Role shows ""Other"""
+P003146,customer,product_signup,Marketing agency,Other,"Role shows ""Other"""
+P003255,customer,(no source),Marketing agency,Other,"Role shows ""Other"""
+P003276,customer,product_signup,Professional services,Other,"Role shows ""Other"""
+P003313,subscriber,organic_search,Education,Other,"Role shows ""Other"""
+P003337,customer,product_signup,Software,Other,"Role shows ""Other"""
+P003384,customer,paid_social,Software,Other,"Role shows ""Other"""
+P003501,lead,paid_social,Retail,Other,"Role shows ""Other"""
+P003570,customer,product_signup,Professional services,Other,"Role shows ""Other"""
+P003626,customer,paid_social,Professional services,Other,"Role shows ""Other"""
+P003655,marketingqualifiedlead,product_signup,Retail,Other,"Role shows ""Other"""
+P003671,customer,product_signup,Nonprofit,Other,"Role shows ""Other"""
+P003686,lead,product_signup,Education,Other,"Role shows ""Other"""
+P003724,lead,product_signup,Nonprofit,Other,"Role shows ""Other"""
+P003761,customer,product_signup,Retail,Other,"Role shows ""Other"""
+P003786,marketingqualifiedlead,event,Professional services,Other,"Role shows ""Other"""
+P003811,lead,product_signup,Education,Other,"Role shows ""Other"""
+P003830,customer,product_signup,Nonprofit,Other,"Role shows ""Other"""
+P003872,customer,product_signup,Healthcare,Other,"Role shows ""Other"""
+P003897,customer,(no source),Software,Other,"Role shows ""Other"""
+P003916,lead,paid_social,Retail,Other,"Role shows ""Other"""
+P003939,customer,product_signup,Professional services,Other,"Role shows ""Other"""
+P003950,customer,event,Software,Other,"Role shows ""Other"""
+P003977,customer,product_signup,Marketing agency,Other,"Role shows ""Other"""
+P004015,customer,product_signup,Software,Other,"Role shows ""Other"""
+P004122,customer,product_signup,Software,Other,"Role shows ""Other"""
+P004154,customer,organic_search,Professional services,Other,"Role shows ""Other"""
+P004155,customer,organic_search,Professional services,Other,"Role shows ""Other"""
+P004164,customer,product_signup,Professional services,Other,"Role shows ""Other"""
+P004196,customer,product_signup,Nonprofit,Other,"Role shows ""Other"""
+P004253,customer,product_signup,Retail,Other,"Role shows ""Other"""
+P004404,lead,paid_social,Nonprofit,Other,"Role shows ""Other"""
+P004413,customer,product_signup,Media and publishing,Other,"Role shows ""Other"""
+P004444,customer,paid_social,Professional services,Other,"Role shows ""Other"""
+P004488,customer,product_signup,Software,Other,"Role shows ""Other"""
+P004531,customer,product_signup,Software,Other,"Role shows ""Other"""
+P004689,customer,product_signup,Professional services,Other,"Role shows ""Other"""
+P004726,subscriber,product_signup,Healthcare,Other,"Role shows ""Other"""
+P004854,customer,product_signup,Healthcare,Other,"Role shows ""Other"""
+P004895,customer,product_signup,Education,Other,"Role shows ""Other"""
+P004974,subscriber,organic_search,Software,Other,"Role shows ""Other"""
+P005012,customer,product_signup,Retail,Other,"Role shows ""Other"""
+P005058,customer,organic_search,Healthcare,Other,"Role shows ""Other"""
+P005107,marketingqualifiedlead,product_signup,Marketing agency,Other,"Role shows ""Other"""
+P005126,customer,paid_social,Retail,Other,"Role shows ""Other"""
+P005309,subscriber,product_signup,Education,Other,"Role shows ""Other"""
+P005440,customer,product_signup,Nonprofit,Other,"Role shows ""Other"""
+P005522,customer,product_signup,Retail,Other,"Role shows ""Other"""
+P005568,customer,event,Healthcare,Other,"Role shows ""Other"""
+P005631,customer,event,Nonprofit,Other,"Role shows ""Other"""
+P005677,customer,product_signup,Media and publishing,Other,"Role shows ""Other"""
+P005695,customer,product_signup,Nonprofit,Other,"Role shows ""Other"""
+P005733,customer,product_signup,Retail,Other,"Role shows ""Other"""
+P005855,customer,product_signup,Professional services,Other,"Role shows ""Other"""
+P005883,marketingqualifiedlead,product_signup,Professional services,Other,"Role shows ""Other"""
+P005901,customer,organic_search,Marketing agency,Other,"Role shows ""Other"""
+P005918,customer,referral,Software,Other,"Role shows ""Other"""
+P005919,customer,organic_search,Software,Other,"Role shows ""Other"""
+P005950,lead,organic_search,Media and publishing,Other,"Role shows ""Other"""
+P005967,marketingqualifiedlead,paid_social,Retail,Other,"Role shows ""Other"""
+P005969,marketingqualifiedlead,product_signup,Retail,Other,"Role shows ""Other"""
+P005997,customer,product_signup,Healthcare,Other,"Role shows ""Other"""
+P006027,customer,product_signup,Professional services,Other,"Role shows ""Other"""
+P006051,customer,product_signup,Software,Other,"Role shows ""Other"""
+P006179,lead,product_signup,Media and publishing,Other,"Role shows ""Other"""
+P006227,marketingqualifiedlead,product_signup,Nonprofit,Other,"Role shows ""Other"""
+P006259,customer,product_signup,Education,Other,"Role shows ""Other"""
+P006322,marketingqualifiedlead,product_signup,Professional services,Other,"Role shows ""Other"""
+P006330,subscriber,product_signup,Education,Other,"Role shows ""Other"""
+P006347,marketingqualifiedlead,organic_search,Healthcare,Other,"Role shows ""Other"""
+P006366,customer,product_signup,Media and publishing,Other,"Role shows ""Other"""
+P006384,lead,product_signup,Media and publishing,Other,"Role shows ""Other"""
+P006393,customer,organic_search,Healthcare,Other,"Role shows ""Other"""
+P006416,customer,organic_search,Healthcare,Other,"Role shows ""Other"""
+P006500,customer,product_signup,Marketing agency,Other,"Role shows ""Other"""
+P006567,customer,webinar,Healthcare,Other,"Role shows ""Other"""
+P006586,customer,product_signup,Media and publishing,Other,"Role shows ""Other"""
+P006588,subscriber,product_signup,Retail,Other,"Role shows ""Other"""
+P006639,customer,product_signup,Marketing agency,Other,"Role shows ""Other"""
+P006648,subscriber,product_signup,Software,Other,"Role shows ""Other"""
+P006678,subscriber,product_signup,Media and publishing,Other,"Role shows ""Other"""
+P006688,customer,product_signup,Nonprofit,Other,"Role shows ""Other"""
+P006691,marketingqualifiedlead,product_signup,Professional services,Other,"Role shows ""Other"""
+P006711,customer,product_signup,Software,Other,"Role shows ""Other"""
+P006750,lead,product_signup,Media and publishing,Other,"Role shows ""Other"""
+P006800,customer,product_signup,Professional services,Other,"Role shows ""Other"""

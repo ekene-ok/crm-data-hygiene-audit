@@ -9,3 +9,4 @@ check,area,issue,records_affected,records_checked,rate_pct,what_it_breaks
 08,Pipeline,Stale open deals,102,222,45.9,Forecast includes pipeline nobody is working
 09,Required fields,Deals with no amount,31,465,6.7,Left out of pipeline value and forecast
 10,Routing,Product-qualified accounts with no sales owner,93,139,66.9,Expansion revenue left to chance
+12,Personalization,Email recipients whose industry or role would show a placeholder,1788,5671,31.5,"Customers see ""Other"" or a gap where their industry or role should be"

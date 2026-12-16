@@ -1,6 +1,11 @@
 ,value
-open_pipeline,5419000
-stale_pipeline,2480000
-stale_deals,102
-product_qualified_accounts,139
-unrouted_pqls,93
+open_pipeline,5419000.0
+stale_pipeline,2480000.0
+stale_deals,102.0
+product_qualified_accounts,139.0
+unrouted_pqls,93.0
+email_audience,5671.0
+personalization_placeholders,1788.0
+placeholder_shows_other,778.0
+placeholder_blank,1010.0
+signup_share_of_placeholders,0.563

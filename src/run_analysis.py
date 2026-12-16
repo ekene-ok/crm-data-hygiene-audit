@@ -29,6 +29,8 @@ CHECKS = [
     ("08_stale_open_deals", "Pipeline", "Stale open deals", "open_deals", "Forecast includes pipeline nobody is working"),
     ("09_deals_missing_amount", "Required fields", "Deals with no amount", "deals", "Left out of pipeline value and forecast"),
     ("10_unrouted_product_qualified", "Routing", "Product-qualified accounts with no sales owner", None, "Expansion revenue left to chance"),
+    ("12_personalization_fallback", "Personalization", "Email recipients whose industry or role would show a placeholder", "email_audience",
+     "Customers see \"Other\" or a gap where their industry or role should be"),
 ]
 
 
@@ -37,8 +39,12 @@ def load():
         sys.path.insert(0, str(Path(__file__).parent))
         import generate_data
         generate_data.main()
+    if not (DATA / "company_profiles.csv").exists():
+        sys.path.insert(0, str(Path(__file__).parent))
+        import generate_profiles
+        generate_profiles.main()
     con = duckdb.connect()
-    for t in ["companies", "contacts", "deals", "workspaces"]:
+    for t in ["companies", "contacts", "deals", "workspaces", "company_profiles", "contact_profiles"]:
         con.execute(f"CREATE TABLE {t} AS SELECT * FROM read_csv_auto('{DATA / (t + '.csv')}')")
     return con
 
@@ -68,6 +74,23 @@ def scorecard(con):
         "product_qualified_accounts": heavy,
         "unrouted_pqls": len(details["10_unrouted_product_qualified"]),
     }
+    pf = details["12_personalization_fallback"]
+    by_source = con.execute("""SELECT COALESCE(lead_source, '(no source)') AS lead_source, COUNT(*) AS recipients
+                               FROM contacts WHERE lifecycle_stage IN ('subscriber', 'lead', 'marketingqualifiedlead', 'customer')
+                               GROUP BY 1""").df().set_index("lead_source")
+    by_source["with_placeholder"] = pf.groupby("lead_source").size()
+    by_source = by_source.fillna(0).astype(int)
+    by_source["placeholder_pct"] = (100 * by_source.with_placeholder / by_source.recipients).round(1)
+    by_source = by_source.sort_values("placeholder_pct", ascending=False)
+    by_source.to_csv(RES / "personalization_by_source.csv")
+    shows_other = int(pf.problem.str.contains('"Other"').sum())
+    extra.update({
+        "email_audience": totals["email_audience"],
+        "personalization_placeholders": len(pf),
+        "placeholder_shows_other": shows_other,
+        "placeholder_blank": len(pf) - shows_other,
+        "signup_share_of_placeholders": round(by_source.loc["product_signup", "with_placeholder"] / len(pf), 3),
+    })
     pd.Series(extra).to_csv(RES / "headline_numbers.csv", header=["value"])
     pql = con.execute((SQL / "11_pql_value.sql").read_text()).df()
     pql.to_csv(RES / "pql_value_at_stake.csv", index=False)
@@ -108,11 +131,26 @@ def chart_pql(extra):
     brand.save(fig, IMG / "02_unrouted_product_qualified.png")
 
 
+def chart_personalization():
+    d = pd.read_csv(RES / "personalization_by_source.csv")
+    names = {"product_signup": "Product sign-up", "(no source)": "No lead source", "organic_search": "Organic search",
+             "paid_social": "Paid social", "webinar": "Webinar", "referral": "Referral", "event": "Event"}
+    top = d.lead_source.iloc[0]
+    fig, ax = brand.chart(height=5.4, label_in=1.9)
+    brand.hbar(ax, [names.get(s_, s_) for s_ in d.lead_source], list(d.placeholder_pct), {0}, lambda v: f"{v:.0f}%", HIGHLIGHT,
+               xmax=100, sublabels=[f"{w:,} of {r:,}" for w, r in zip(d.with_placeholder, d.recipients)])
+    brand.titles(fig, f"{d.placeholder_pct.iloc[0]:.0f}% of {names.get(top, top).lower()} contacts would get an email with a placeholder",
+                 "Email recipients whose industry or job role is \"Other\" or blank, by how the contact first arrived")
+    brand.credit(fig, "Synthetic HubSpot-style CRM export, 20 Nov 2026 snapshot")
+    brand.save(fig, IMG / "03_personalization_fallback.png")
+
+
 def main():
     IMG.mkdir(exist_ok=True)
     sc, details, extra = scorecard(load())
     chart_mql(details["07_mql_follow_up"])
     chart_pql(extra)
+    chart_personalization()
     print("\ncharts saved to images/")
 
 
