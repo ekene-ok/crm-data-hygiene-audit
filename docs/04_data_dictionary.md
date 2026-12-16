@@ -51,3 +51,17 @@ Synthetic export modelled on HubSpot's standard objects and internal property na
 | active_users_30d | Users active in the last 30 days |
 | recordings_30d | Recordings created in the last 30 days |
 | invites_sent_30d | Teammate invites sent in the last 30 days |
+
+## company_profiles.csv
+
+| Column | Meaning |
+|---|---|
+| company_id | Associated company |
+| industry | Company industry picklist ("Other" or blank for some records) |
+
+## contact_profiles.csv
+
+| Column | Meaning |
+|---|---|
+| contact_id | Associated contact |
+| job_role | Job role picklist ("Other" or blank for some records) |
