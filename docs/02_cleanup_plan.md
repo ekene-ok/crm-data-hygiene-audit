@@ -30,7 +30,7 @@ Ordered by revenue impact first, then by effort. "Fix" cleans what exists; "Prev
 
 ## Ongoing: keep it clean
 
-- Run the ten checks in [sql/](../sql/) weekly and track each rate over time
+- Run the eleven checks in [sql/](../sql/) weekly and track each rate over time
 - Share a one-page data health report with sales and marketing leadership each month
 - Review every new integration for which fields it writes and whether it can create duplicates before turning it on
 

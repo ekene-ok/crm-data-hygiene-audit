@@ -16,6 +16,7 @@
 | 08 | Pipeline | Stale open deals | 102 | 222 open deals | 45.9% | Forecast includes pipeline nobody is working |
 | 09 | Required fields | Deals with no amount | 31 | 465 deals | 6.7% | Left out of pipeline value and forecast |
 | 10 | Routing | Product-qualified accounts with no sales owner | 93 | 139 | 66.9% | Expansion revenue left to chance |
+| 12 | Personalization | Email recipients whose industry or role would show a placeholder | 1,788 | 5,671 email recipients | 31.5% | Customers see "Other" or a gap where their industry or role should be |
 
 Source: [results/scorecard.csv](../results/scorecard.csv). Each row has its own query in [sql/](../sql/) and a record-level file in [results/](../results/).
 
@@ -59,6 +60,13 @@ The forecast is overstated until these are updated or closed out.
 - **Duplicate companies:** 72 created from a subdomain (for example app.example.com) alongside the main domain
 - **Lifecycle:** 57 contacts marked "customer" at free-plan companies with no closed-won deal
 - **Deal amounts:** 31 deals (6.7%) have no amount
+
+## Finding 5: personalization fields would put placeholders in front of customers
+
+- **Scale:** 1,788 of the 5,671 people a marketing email can reach (31.5%) have an industry or job role of "Other" or blank. 1,241 are customers
+- **What they'd see:** 615 would get "How Other teams use Ferncast"; 525 have no industry at all, often because the contact isn't linked to a company; 648 have a missing or "Other" job role, so the role-based tip falls back
+- **Cause:** product sign-ups are 42% affected against 22% to 25% for every other source, and make up 56% of the total, because the sign-up form starts industry on "Other" and leaves job role optional
+- **Fix:** a send-time rule that routes placeholder records to the general version, no default value on the sign-up picklist, and a weekly placeholder count by source
 
 ## What I would check first in a real account
 
