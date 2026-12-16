@@ -8,4 +8,5 @@ UNION ALL SELECT 'mqls',                    COUNT(*) FROM contacts WHERE lifecyc
 UNION ALL SELECT 'open_deals',              COUNT(*) FROM deals WHERE dealstage NOT IN ('closedwon', 'closedlost')
 UNION ALL SELECT 'open_pipeline',           CAST(SUM(amount) AS BIGINT) FROM deals WHERE dealstage NOT IN ('closedwon', 'closedlost')
 UNION ALL SELECT 'deals',                   COUNT(*) FROM deals
-UNION ALL SELECT 'self_serve_workspaces',   COUNT(*) FROM workspaces;
+UNION ALL SELECT 'self_serve_workspaces',   COUNT(*) FROM workspaces
+UNION ALL SELECT 'email_audience',          COUNT(*) FROM contacts WHERE lifecycle_stage IN ('subscriber', 'lead', 'marketingqualifiedlead', 'customer');
