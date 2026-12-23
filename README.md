@@ -1,16 +1,18 @@
 # CRM Data Hygiene Audit: Ferncast
 
-**In one line:** the biggest problem in this customer database wasn't messy data, it was leads and accounts that nobody in sales was assigned to.
+**In one line:** messy data wasn't the biggest problem in this customer database. It was all the leads and accounts that nobody in sales had been given.
 
-A CRM is the system sales and marketing use to track contacts, companies and deals. When it's unreliable, leads get missed and forecasts are wrong. I audited a made-up CRM export for Ferncast, a fictional video and podcast recording app, with eleven checks for common problems, then wrote a cleanup plan.
+**Want to guess first?** [Try this one in my guessing game](https://ekene-ok.github.io/#b)
+
+A CRM is where sales and marketing keep track of contacts, companies and deals. If you can't trust it, leads get missed and the forecast is wrong. Ferncast is a made-up video and podcast recording app. I ran eleven checks on its made-up CRM data to see what was going wrong, then wrote a plan to clean it up.
 
 ## What I found
 
-- **Most leads that weren't followed up within a day had never been assigned to anyone.** 69% of marketing leads missed the 24-hour follow-up
-- **Two thirds of the busiest self-serve customer teams had nobody in sales talking to them.** That's a missed $84K to $251K a year in new deals
-- **Almost half the open sales forecast was stale:** $2.48M of $5.42M had a passed close date or no activity in 30 days
-- **Nearly a third of marketing emails would go out with a placeholder.** 1,788 of the 5,671 people on the email list have an industry or job role of "Other" or blank. An email that uses those fields would print "Other" or leave a gap. 1,241 of them are paying customers. Product sign-ups cause more than half, because the sign-up form starts on "Other"
-- **Duplicates and missing fields exist but are smaller problems** (under 9% each)
+- **Most of the leads that didn't hear back within a day were never given to anyone.** 69% of marketing leads missed the 24-hour follow-up
+- **Two thirds of the busiest self-serve teams had nobody in sales talking to them.** That's $84K to $251K a year in new deals they're missing out on
+- **Almost half of the sales forecast was out of date.** $2.48M of the $5.42M was past its close date or hadn't been touched in 30 days
+- **Nearly a third of marketing emails would go out with a placeholder in them.** 1,788 of the 5,671 people on the email list have "Other" or nothing at all for their industry or job role, so an email using those details would say "Other" or leave a gap. 1,241 of them are paying customers. More than half come from product sign-ups, because the form starts on "Other"
+- **There are duplicates and missing details too, but they're smaller problems** (under 9% each)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/01_mql_follow_up_dark.png">
@@ -33,10 +35,10 @@ A CRM is the system sales and marketing use to track contacts, companies and dea
 
 ## What I'd do
 
-1. Fix lead routing first, so every lead and active account gets an owner automatically
-2. Clean up stale deals so the forecast reflects reality
-3. Check personalization fields before every send: people with "Other" or a blank get the general version of the email, and the sign-up form stops starting on "Other"
-4. Then tackle duplicates and missing fields, with simple automated rules to keep them from coming back
+1. Fix who gets what first, so every lead and active account has an owner right away
+2. Clear out the old deals so the forecast shows what's really there
+3. Check those details before every send. If someone has "Other" or a blank, give them the general email, and stop the sign-up form from starting on "Other"
+4. Then go after duplicates and missing details, with simple rules that keep them from coming back
 
 ## Words used here
 
